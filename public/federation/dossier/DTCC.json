@@ -1,11 +1,11 @@
 {
   "entity": "DTCC",
   "node": "34539544",
-  "compiled_at": "2026-11-18T08:15:55.992089+00:00",
-  "digest": "sha256:f86dc90272dcfd61eea0807470935e2cf204c1148dcab010c2ec9558926a7dba",
+  "compiled_at": "2026-11-27T19:59:02.830607+00:00",
+  "digest": "sha256:dff58d759cb6841f9252543069185e164adf9a60153c4f5233954470f73e6e9b",
   "own_numbers": {
     "phi_s": 1.6181,
-    "kappa": 0.1795,
+    "kappa": 0.0982,
     "mass": 0.184606,
     "power": null,
     "extraction": null,
@@ -128,16 +128,16 @@
   },
   "drift": {
     "level": "flag",
-    "headline": "phi_s +7990% over 385 cycles",
-    "cycles": 385,
+    "headline": "phi_s +7990% over 386 cycles",
+    "cycles": 386,
     "delta_last_cycle": {
-      "phi_s": 1.6181,
-      "kappa": 0.0694,
+      "phi_s": 0.0,
+      "kappa": -0.0813,
       "boundary_score": 0.0
     }
   },
   "network_plugs": {
-    "freshness": "live",
+    "freshness": "live_at_request",
     "inbound": [
       {
         "network": "fred",
@@ -175,7 +175,7 @@
       "source": null,
       "last_observed_at": "2026-11-16T01:08:16.813250+00:00",
       "last_delta_i": null,
-      "stale": false
+      "stale": true
     }
   },
   "claims": [
@@ -299,10 +299,10 @@
     "cite_class": "citeable",
     "source": "settlement_primary_landing",
     "wire": "settlement_substrate",
-    "ts": "2026-11-18T07:55:37.010517+00:00",
+    "ts": "2026-11-18T11:22:34.802917+00:00",
     "write_reason": "first_observation",
     "source_url": null,
-    "vault_row_ref": "vault:117:DTCC:settlement_primary_landing:2026-11-18T07:55:37.010517+00:00",
+    "vault_row_ref": "vault:129:DTCC:settlement_primary_landing:2026-11-18T11:22:34.802917+00:00",
     "sensor_id": null,
     "surge_domain": "progression",
     "sigma_key": "sigma_progression",
@@ -334,8 +334,8 @@
   "field_state": {
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "DTCC",
-    "observed_at": "2026-11-18T07:55:37.010517+00:00",
-    "compiled_at": "2026-11-18T08:15:55.992089+00:00",
+    "observed_at": "2026-11-18T11:22:34.802917+00:00",
+    "compiled_at": "2026-11-27T19:59:02.830607+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -557,9 +557,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-11-18T08:15:55.992089+00:00",
-        "last_observation": "2026-11-18T07:55:37.010517+00:00",
-        "drift_cycles": 385
+        "compiled_at": "2026-11-27T19:59:02.830607+00:00",
+        "last_observation": "2026-11-18T11:22:34.802917+00:00",
+        "drift_cycles": 386
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -777,7 +777,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.1795,
+        "value": 0.0982,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -903,7 +903,7 @@
         "entity_id": "DTCC",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.1795,
+        "magnitude": 0.0982,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -1010,7 +1010,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:5e91d4a867698270d0d9879d1a5e9ce8fe3f145579d918bce9b035b273537abd"
+    "snapshot_id": "sha256:ca3abf8388fef69f049945e2c0c559000217a5bd13e2114d2a51aa1450644a34"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -1049,24 +1049,24 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:5e91d4a867698270d0d9879d1a5e9ce8fe3f145579d918bce9b035b273537abd",
-  "projection_compiled_at": "2026-11-18T08:15:56.148658+00:00",
+  "source_snapshot_id": "sha256:ca3abf8388fef69f049945e2c0c559000217a5bd13e2114d2a51aa1450644a34",
+  "projection_compiled_at": "2026-11-27T19:59:02.973043+00:00",
   "freshness": {
-    "source_observed_at": "2026-11-18T07:55:37.010517+00:00",
-    "projection_compiled_at": "2026-11-18T08:15:56.148658+00:00",
-    "age_seconds": 1219,
+    "source_observed_at": "2026-11-18T11:22:34.802917+00:00",
+    "projection_compiled_at": "2026-11-27T19:59:02.973043+00:00",
+    "age_seconds": 808588,
     "status": "CURRENT",
     "relative_to": "projection_compiled_at"
   },
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:5e91d4a867698270d0d9879d1a5e9ce8fe3f145579d918bce9b035b273537abd",
-    "compiled_at": "2026-11-18T08:15:56.148658+00:00",
+    "source_snapshot_id": "sha256:ca3abf8388fef69f049945e2c0c559000217a5bd13e2114d2a51aa1450644a34",
+    "compiled_at": "2026-11-27T19:59:02.973043+00:00",
     "freshness": {
-      "source_observed_at": "2026-11-18T07:55:37.010517+00:00",
-      "projection_compiled_at": "2026-11-18T08:15:56.148658+00:00",
-      "age_seconds": 1219,
+      "source_observed_at": "2026-11-18T11:22:34.802917+00:00",
+      "projection_compiled_at": "2026-11-27T19:59:02.973043+00:00",
+      "age_seconds": 808588,
       "status": "CURRENT",
       "relative_to": "projection_compiled_at"
     },
@@ -1139,7 +1139,7 @@
       }
     ],
     "state": {
-      "observed_at": "2026-11-18T07:55:37.010517+00:00",
+      "observed_at": "2026-11-18T11:22:34.802917+00:00",
       "snapshot_role": "PROSPECTIVE_SNAPSHOT",
       "identity_contract": "geniusflow.observer_identity.v1",
       "t0_labeled": false
@@ -1169,9 +1169,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-11-18T08:15:55.992089+00:00",
-          "last_observation": "2026-11-18T07:55:37.010517+00:00",
-          "drift_cycles": 385
+          "compiled_at": "2026-11-27T19:59:02.830607+00:00",
+          "last_observation": "2026-11-18T11:22:34.802917+00:00",
+          "drift_cycles": 386
         },
         "reason": null,
         "family": "observation_age",
@@ -1463,9 +1463,9 @@
     "observation_clock": {
       "entity": "DTCC",
       "first_prospective_observation": "2026-08-25T03:36:57.633383+00:00",
-      "latest_prospective_observation": "2026-11-18T07:55:37.010517+00:00",
-      "n_prospective_snapshots": 324,
-      "identity_comparable_transitions": 317,
+      "latest_prospective_observation": "2026-11-18T11:22:34.802917+00:00",
+      "n_prospective_snapshots": 326,
+      "identity_comparable_transitions": 319,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",

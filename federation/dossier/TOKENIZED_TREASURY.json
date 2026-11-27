@@ -1,11 +1,11 @@
 {
   "entity": "TOKENIZED_TREASURY",
   "node": "34539544",
-  "compiled_at": "2026-11-18T08:16:18.763359+00:00",
-  "digest": "sha256:bf4d8cc24003655851908d15e2b08f23079119b60d682d73f9c287dd20b63f17",
+  "compiled_at": "2026-11-27T19:59:29.698916+00:00",
+  "digest": "sha256:9f705983f467102a29efec5e712637d65d592fa00c90290aacf8704efcca94ab",
   "own_numbers": {
-    "phi_s": 1.6521,
-    "kappa": 0.1795,
+    "phi_s": 3.2702,
+    "kappa": 0.0982,
     "mass": 0.172245,
     "power": 0.13,
     "extraction": 1085704.489796,
@@ -205,18 +205,18 @@
   },
   "drift": {
     "level": "flag",
-    "headline": "phi_s +5145% over 385 cycles",
-    "cycles": 385,
+    "headline": "phi_s +10282% over 386 cycles",
+    "cycles": 386,
     "delta_last_cycle": {
-      "phi_s": 0.0,
-      "kappa": 0.0694,
+      "phi_s": 1.6181,
+      "kappa": -0.0813,
       "power": 0.0,
       "extraction": 0.0,
       "boundary_score": 0.0
     }
   },
   "network_plugs": {
-    "freshness": "live",
+    "freshness": "live_at_request",
     "inbound": [
       {
         "network": "fred",
@@ -252,9 +252,9 @@
     ],
     "observation": {
       "source": "propagated",
-      "last_observed_at": "2026-11-17T23:46:30.258951+00:00",
+      "last_observed_at": "2026-11-18T10:03:55.277903+00:00",
       "last_delta_i": Infinity,
-      "stale": false
+      "stale": true
     }
   },
   "claims": [
@@ -378,10 +378,10 @@
     "cite_class": "citeable",
     "source": "defillama",
     "wire": "defillama",
-    "ts": "2026-11-18T07:55:34.951022+00:00",
-    "write_reason": "first_observation",
+    "ts": "2026-11-27T19:35:03.398194+00:00",
+    "write_reason": "stale_224h",
     "source_url": null,
-    "vault_row_ref": "vault:105:TOKENIZED_TREASURY:defillama:2026-11-18T07:55:34.951022+00:00",
+    "vault_row_ref": "vault:113:TOKENIZED_TREASURY:defillama:2026-11-27T19:35:03.398194+00:00",
     "sensor_id": null,
     "surge_domain": "progression",
     "sigma_key": "sigma_progression",
@@ -413,8 +413,8 @@
   "field_state": {
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "TOKENIZED_TREASURY",
-    "observed_at": "2026-11-18T07:55:34.951022+00:00",
-    "compiled_at": "2026-11-18T08:16:18.763359+00:00",
+    "observed_at": "2026-11-27T19:35:03.398194+00:00",
+    "compiled_at": "2026-11-27T19:59:29.698916+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -659,9 +659,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-11-18T08:16:18.763359+00:00",
-        "last_observation": "2026-11-18T07:55:34.951022+00:00",
-        "drift_cycles": 385
+        "compiled_at": "2026-11-27T19:59:29.698916+00:00",
+        "last_observation": "2026-11-27T19:35:03.398194+00:00",
+        "drift_cycles": 386
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -878,7 +878,7 @@
     ],
     "metric_outputs": {
       "phi_s": {
-        "value": 1.6521,
+        "value": 3.2702,
         "unit": "dimensionless_index",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -895,7 +895,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.1795,
+        "value": 0.0982,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -967,7 +967,7 @@
         "entity_id": "TOKENIZED_TREASURY",
         "value_path": "own_numbers.phi_s",
         "display_glyph": "\u03a6_S",
-        "magnitude": 1.6521,
+        "magnitude": 3.2702,
         "kind": "derived",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -1021,7 +1021,7 @@
         "entity_id": "TOKENIZED_TREASURY",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.1795,
+        "magnitude": 0.0982,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -1128,7 +1128,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:01fc64d4fa6b6f2d8336f6fc9d4bfa1ed56e82d235f3d7bcd66ea46c91f0cf0b"
+    "snapshot_id": "sha256:bf3eb4220a1c87f3321e60af107d0907dc6a47e0551bc160c025fddd8f7cc0c5"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -1167,24 +1167,24 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:01fc64d4fa6b6f2d8336f6fc9d4bfa1ed56e82d235f3d7bcd66ea46c91f0cf0b",
-  "projection_compiled_at": "2026-11-18T08:16:18.921379+00:00",
+  "source_snapshot_id": "sha256:bf3eb4220a1c87f3321e60af107d0907dc6a47e0551bc160c025fddd8f7cc0c5",
+  "projection_compiled_at": "2026-11-27T19:59:29.843227+00:00",
   "freshness": {
-    "source_observed_at": "2026-11-18T07:55:34.951022+00:00",
-    "projection_compiled_at": "2026-11-18T08:16:18.921379+00:00",
-    "age_seconds": 1243,
+    "source_observed_at": "2026-11-27T19:35:03.398194+00:00",
+    "projection_compiled_at": "2026-11-27T19:59:29.843227+00:00",
+    "age_seconds": 1466,
     "status": "CURRENT",
     "relative_to": "projection_compiled_at"
   },
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:01fc64d4fa6b6f2d8336f6fc9d4bfa1ed56e82d235f3d7bcd66ea46c91f0cf0b",
-    "compiled_at": "2026-11-18T08:16:18.921379+00:00",
+    "source_snapshot_id": "sha256:bf3eb4220a1c87f3321e60af107d0907dc6a47e0551bc160c025fddd8f7cc0c5",
+    "compiled_at": "2026-11-27T19:59:29.843227+00:00",
     "freshness": {
-      "source_observed_at": "2026-11-18T07:55:34.951022+00:00",
-      "projection_compiled_at": "2026-11-18T08:16:18.921379+00:00",
-      "age_seconds": 1243,
+      "source_observed_at": "2026-11-27T19:35:03.398194+00:00",
+      "projection_compiled_at": "2026-11-27T19:59:29.843227+00:00",
+      "age_seconds": 1466,
       "status": "CURRENT",
       "relative_to": "projection_compiled_at"
     },
@@ -1257,7 +1257,7 @@
       }
     ],
     "state": {
-      "observed_at": "2026-11-18T07:55:34.951022+00:00",
+      "observed_at": "2026-11-27T19:35:03.398194+00:00",
       "snapshot_role": "PROSPECTIVE_SNAPSHOT",
       "identity_contract": "geniusflow.observer_identity.v1",
       "t0_labeled": false
@@ -1294,9 +1294,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-11-18T08:16:18.763359+00:00",
-          "last_observation": "2026-11-18T07:55:34.951022+00:00",
-          "drift_cycles": 385
+          "compiled_at": "2026-11-27T19:59:29.698916+00:00",
+          "last_observation": "2026-11-27T19:35:03.398194+00:00",
+          "drift_cycles": 386
         },
         "reason": null,
         "family": "observation_age",
@@ -1661,9 +1661,9 @@
     "observation_clock": {
       "entity": "TOKENIZED_TREASURY",
       "first_prospective_observation": "2026-08-25T03:36:54.256551+00:00",
-      "latest_prospective_observation": "2026-11-18T07:55:34.951022+00:00",
-      "n_prospective_snapshots": 326,
-      "identity_comparable_transitions": 319,
+      "latest_prospective_observation": "2026-11-27T19:35:03.398194+00:00",
+      "n_prospective_snapshots": 328,
+      "identity_comparable_transitions": 321,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
