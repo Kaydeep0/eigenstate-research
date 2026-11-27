@@ -1,11 +1,11 @@
 {
   "entity": "DAN_GALLAGHER",
   "node": "34539544",
-  "compiled_at": "2026-11-27T23:11:50.111529+00:00",
-  "digest": "sha256:d0892d2c54fe86fc6935ed3ea438b4bb0af8505989f3106af053fffbc5003249",
+  "compiled_at": "2026-11-27T23:36:27.157519+00:00",
+  "digest": "sha256:4bf608f0b7772d58c333a1ac148093eec6cfcf5ae234044f7cfdb598ff1c873a",
   "own_numbers": {
     "phi_s": 0.02,
-    "kappa": 0.0982,
+    "kappa": 0.4343,
     "mass": 0.0348,
     "power": null,
     "extraction": null,
@@ -62,12 +62,12 @@
     "well": "fiat"
   },
   "drift": {
-    "level": "steady",
-    "headline": null,
-    "cycles": 386,
+    "level": "flag",
+    "headline": "kappa +0.422 over 387 cycles",
+    "cycles": 387,
     "delta_last_cycle": {
       "phi_s": 0.0,
-      "kappa": -0.0813,
+      "kappa": 0.3361,
       "boundary_score": 0.0
     }
   },
@@ -216,7 +216,7 @@
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "DAN_GALLAGHER",
     "observed_at": null,
-    "compiled_at": "2026-11-27T23:11:50.111529+00:00",
+    "compiled_at": "2026-11-27T23:36:27.157519+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -382,9 +382,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-11-27T23:11:50.111529+00:00",
+        "compiled_at": "2026-11-27T23:36:27.157519+00:00",
         "last_observation": null,
-        "drift_cycles": 386
+        "drift_cycles": 387
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -546,7 +546,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.0982,
+        "value": 0.4343,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -672,7 +672,7 @@
         "entity_id": "DAN_GALLAGHER",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.0982,
+        "magnitude": 0.4343,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -779,7 +779,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:c8fa358df2d43da0b4b76753c299e7dd0e97b8d64bd7d4be101147344b04320d"
+    "snapshot_id": "sha256:ceeec1a3495af35074385aaddba1909f4d061cb422cd888a4cad792636744725"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -818,11 +818,11 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:c8fa358df2d43da0b4b76753c299e7dd0e97b8d64bd7d4be101147344b04320d",
-  "projection_compiled_at": "2026-11-27T23:11:50.468891+00:00",
+  "source_snapshot_id": "sha256:ceeec1a3495af35074385aaddba1909f4d061cb422cd888a4cad792636744725",
+  "projection_compiled_at": "2026-11-27T23:36:27.289215+00:00",
   "freshness": {
     "source_observed_at": null,
-    "projection_compiled_at": "2026-11-27T23:11:50.468891+00:00",
+    "projection_compiled_at": "2026-11-27T23:36:27.289215+00:00",
     "age_seconds": null,
     "status": "UNKNOWN",
     "relative_to": "projection_compiled_at"
@@ -830,11 +830,11 @@
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:c8fa358df2d43da0b4b76753c299e7dd0e97b8d64bd7d4be101147344b04320d",
-    "compiled_at": "2026-11-27T23:11:50.468891+00:00",
+    "source_snapshot_id": "sha256:ceeec1a3495af35074385aaddba1909f4d061cb422cd888a4cad792636744725",
+    "compiled_at": "2026-11-27T23:36:27.289215+00:00",
     "freshness": {
       "source_observed_at": null,
-      "projection_compiled_at": "2026-11-27T23:11:50.468891+00:00",
+      "projection_compiled_at": "2026-11-27T23:36:27.289215+00:00",
       "age_seconds": null,
       "status": "UNKNOWN",
       "relative_to": "projection_compiled_at"
@@ -938,9 +938,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-11-27T23:11:50.111529+00:00",
+          "compiled_at": "2026-11-27T23:36:27.157519+00:00",
           "last_observation": null,
-          "drift_cycles": 386
+          "drift_cycles": 387
         },
         "reason": null,
         "family": "observation_age",
@@ -1085,8 +1085,8 @@
       "entity": "DAN_GALLAGHER",
       "first_prospective_observation": null,
       "latest_prospective_observation": null,
-      "n_prospective_snapshots": 320,
-      "identity_comparable_transitions": 315,
+      "n_prospective_snapshots": 321,
+      "identity_comparable_transitions": 316,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",

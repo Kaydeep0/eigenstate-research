@@ -1,11 +1,11 @@
 {
   "entity": "UK_JURISDICTION",
   "node": "34539544",
-  "compiled_at": "2026-11-27T23:13:03.333716+00:00",
-  "digest": "sha256:9f6c5f5a528a6babe1a06e3c6087d747544073a90c9e7b04f38e75e4f3c4db71",
+  "compiled_at": "2026-11-27T23:36:58.589533+00:00",
+  "digest": "sha256:b689f7e683a21d83a757aa902a7806600e4d0b9cb7f3ab7db2e25686553fd18f",
   "own_numbers": {
     "phi_s": 0.048,
-    "kappa": 0.0982,
+    "kappa": 0.4343,
     "mass": 0.087,
     "power": null,
     "extraction": null,
@@ -98,12 +98,12 @@
     "well": "fiat"
   },
   "drift": {
-    "level": "steady",
-    "headline": null,
-    "cycles": 386,
+    "level": "flag",
+    "headline": "kappa +0.410 over 387 cycles",
+    "cycles": 387,
     "delta_last_cycle": {
       "phi_s": 0.0,
-      "kappa": -0.0813,
+      "kappa": 0.3361,
       "memory_mass": 0.0,
       "boundary_score": 0.0
     }
@@ -253,7 +253,7 @@
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "UK_JURISDICTION",
     "observed_at": null,
-    "compiled_at": "2026-11-27T23:13:03.333716+00:00",
+    "compiled_at": "2026-11-27T23:36:58.589533+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -427,9 +427,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-11-27T23:13:03.333716+00:00",
+        "compiled_at": "2026-11-27T23:36:58.589533+00:00",
         "last_observation": null,
-        "drift_cycles": 386
+        "drift_cycles": 387
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -599,7 +599,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.0982,
+        "value": 0.4343,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -725,7 +725,7 @@
         "entity_id": "UK_JURISDICTION",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.0982,
+        "magnitude": 0.4343,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -832,7 +832,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:5a91c72b1148600ca2674fb4eb290278c6e50db49bb6f2bb04d8490b4aecaa5c"
+    "snapshot_id": "sha256:57c9c765251f718ff22d328b8727d623f2e5fd7508bbfd161e61b834dd22ccee"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -871,11 +871,11 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:5a91c72b1148600ca2674fb4eb290278c6e50db49bb6f2bb04d8490b4aecaa5c",
-  "projection_compiled_at": "2026-11-27T23:13:03.724911+00:00",
+  "source_snapshot_id": "sha256:57c9c765251f718ff22d328b8727d623f2e5fd7508bbfd161e61b834dd22ccee",
+  "projection_compiled_at": "2026-11-27T23:36:58.724071+00:00",
   "freshness": {
     "source_observed_at": null,
-    "projection_compiled_at": "2026-11-27T23:13:03.724911+00:00",
+    "projection_compiled_at": "2026-11-27T23:36:58.724071+00:00",
     "age_seconds": null,
     "status": "UNKNOWN",
     "relative_to": "projection_compiled_at"
@@ -883,11 +883,11 @@
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:5a91c72b1148600ca2674fb4eb290278c6e50db49bb6f2bb04d8490b4aecaa5c",
-    "compiled_at": "2026-11-27T23:13:03.724911+00:00",
+    "source_snapshot_id": "sha256:57c9c765251f718ff22d328b8727d623f2e5fd7508bbfd161e61b834dd22ccee",
+    "compiled_at": "2026-11-27T23:36:58.724071+00:00",
     "freshness": {
       "source_observed_at": null,
-      "projection_compiled_at": "2026-11-27T23:13:03.724911+00:00",
+      "projection_compiled_at": "2026-11-27T23:36:58.724071+00:00",
       "age_seconds": null,
       "status": "UNKNOWN",
       "relative_to": "projection_compiled_at"
@@ -991,9 +991,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-11-27T23:13:03.333716+00:00",
+          "compiled_at": "2026-11-27T23:36:58.589533+00:00",
           "last_observation": null,
-          "drift_cycles": 386
+          "drift_cycles": 387
         },
         "reason": null,
         "family": "observation_age",
@@ -1190,8 +1190,8 @@
       "entity": "UK_JURISDICTION",
       "first_prospective_observation": null,
       "latest_prospective_observation": null,
-      "n_prospective_snapshots": 318,
-      "identity_comparable_transitions": 313,
+      "n_prospective_snapshots": 319,
+      "identity_comparable_transitions": 314,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",

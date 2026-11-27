@@ -1,11 +1,11 @@
 {
   "entity": "BLUESKY",
   "node": "34539544",
-  "compiled_at": "2026-11-27T23:11:32.393755+00:00",
-  "digest": "sha256:7b283cedea2274be1ce506abb1a7ee025eb7b9afec8ed3d2290f28c7dc6a20dd",
+  "compiled_at": "2026-11-27T23:36:19.612593+00:00",
+  "digest": "sha256:27c29e6d47149d2d824cc61c0bb265ebb8b1b41ed2cadb7a13fbe72b9fee718b",
   "own_numbers": {
     "phi_s": 0.02,
-    "kappa": 0.0982,
+    "kappa": 0.4343,
     "mass": 0.0348,
     "power": null,
     "extraction": null,
@@ -78,12 +78,12 @@
     "well": "fiat"
   },
   "drift": {
-    "level": "steady",
-    "headline": null,
-    "cycles": 386,
+    "level": "flag",
+    "headline": "kappa +0.398 over 387 cycles",
+    "cycles": 387,
     "delta_last_cycle": {
       "phi_s": 0.0,
-      "kappa": -0.0813,
+      "kappa": 0.3361,
       "boundary_score": 0.0
     }
   },
@@ -232,7 +232,7 @@
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "BLUESKY",
     "observed_at": null,
-    "compiled_at": "2026-11-27T23:11:32.393755+00:00",
+    "compiled_at": "2026-11-27T23:36:19.612593+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -422,9 +422,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-11-27T23:11:32.393755+00:00",
+        "compiled_at": "2026-11-27T23:36:19.612593+00:00",
         "last_observation": null,
-        "drift_cycles": 386
+        "drift_cycles": 387
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -610,7 +610,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.0982,
+        "value": 0.4343,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -736,7 +736,7 @@
         "entity_id": "BLUESKY",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.0982,
+        "magnitude": 0.4343,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -843,7 +843,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:50bca770231ea75ce060dbe7cdaed63c546471518fa158dc3122baf864e4f34c"
+    "snapshot_id": "sha256:862507ad7341568ea506e691c48c3c4091f178bb8e41276bac3026fc6e3d9587"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -882,11 +882,11 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:50bca770231ea75ce060dbe7cdaed63c546471518fa158dc3122baf864e4f34c",
-  "projection_compiled_at": "2026-11-27T23:11:32.757241+00:00",
+  "source_snapshot_id": "sha256:862507ad7341568ea506e691c48c3c4091f178bb8e41276bac3026fc6e3d9587",
+  "projection_compiled_at": "2026-11-27T23:36:19.742081+00:00",
   "freshness": {
     "source_observed_at": null,
-    "projection_compiled_at": "2026-11-27T23:11:32.757241+00:00",
+    "projection_compiled_at": "2026-11-27T23:36:19.742081+00:00",
     "age_seconds": null,
     "status": "UNKNOWN",
     "relative_to": "projection_compiled_at"
@@ -894,11 +894,11 @@
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:50bca770231ea75ce060dbe7cdaed63c546471518fa158dc3122baf864e4f34c",
-    "compiled_at": "2026-11-27T23:11:32.757241+00:00",
+    "source_snapshot_id": "sha256:862507ad7341568ea506e691c48c3c4091f178bb8e41276bac3026fc6e3d9587",
+    "compiled_at": "2026-11-27T23:36:19.742081+00:00",
     "freshness": {
       "source_observed_at": null,
-      "projection_compiled_at": "2026-11-27T23:11:32.757241+00:00",
+      "projection_compiled_at": "2026-11-27T23:36:19.742081+00:00",
       "age_seconds": null,
       "status": "UNKNOWN",
       "relative_to": "projection_compiled_at"
@@ -1002,9 +1002,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-11-27T23:11:32.393755+00:00",
+          "compiled_at": "2026-11-27T23:36:19.612593+00:00",
           "last_observation": null,
-          "drift_cycles": 386
+          "drift_cycles": 387
         },
         "reason": null,
         "family": "observation_age",
@@ -1213,8 +1213,8 @@
       "entity": "BLUESKY",
       "first_prospective_observation": null,
       "latest_prospective_observation": null,
-      "n_prospective_snapshots": 319,
-      "identity_comparable_transitions": 314,
+      "n_prospective_snapshots": 320,
+      "identity_comparable_transitions": 315,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
