@@ -1,11 +1,11 @@
 {
   "entity": "BAFIN",
   "node": "34539544",
-  "compiled_at": "2026-11-28T05:03:18.994388+00:00",
-  "digest": "sha256:19a6f85a9d68f15728a22da99bd3e8b7f9f0758427f816e5c3f8576c6e54857f",
+  "compiled_at": "2026-11-29T23:02:55.018523+00:00",
+  "digest": "sha256:c5766e6a00eeea234f0c58984e7e8c4d8250f13680ad3ab1ad099cba0c02a32b",
   "own_numbers": {
     "phi_s": 1.6341,
-    "kappa": 0.1607,
+    "kappa": 0.1044,
     "mass": 0.087,
     "power": null,
     "extraction": null,
@@ -102,25 +102,25 @@
   },
   "drift": {
     "level": "flag",
-    "headline": "phi_s +10113% over 388 cycles",
-    "cycles": 388,
+    "headline": "phi_s +10113% over 391 cycles",
+    "cycles": 391,
     "delta_last_cycle": {
       "phi_s": 0.0,
-      "kappa": -0.2736,
+      "kappa": -0.0414,
       "memory_mass": 0.0,
       "boundary_score": 0.0
     }
   },
   "network_plugs": {
-    "freshness": "live_at_request",
+    "freshness": "live",
     "inbound": [
       {
         "network": "fred",
         "kind": "macro_primary",
-        "status": "live_at_request",
+        "status": "live",
         "series_id": "GDP",
         "label": "de_regulatory_gdp_proxy",
-        "last_observed_at": "2026-11-06T14:52:10.971320+00:00",
+        "last_observed_at": "2026-11-29T22:39:08.130764+00:00",
         "note": "fredgraph.csv at feed request time; parkash macro via population_field"
       }
     ],
@@ -274,10 +274,10 @@
     "cite_class": "citeable",
     "source": "regulator_publication_feed",
     "wire": "international_regulators",
-    "ts": "2026-11-28T02:42:41.025160+00:00",
+    "ts": "2026-11-29T22:40:17.935917+00:00",
     "write_reason": "first_observation",
     "source_url": null,
-    "vault_row_ref": "vault:131:BAFIN:regulator_publication_feed:2026-11-28T02:42:41.025160+00:00",
+    "vault_row_ref": "vault:132:BAFIN:regulator_publication_feed:2026-11-29T22:40:17.935917+00:00",
     "sensor_id": null,
     "surge_domain": "progression",
     "sigma_key": "sigma_progression",
@@ -309,8 +309,8 @@
   "field_state": {
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "BAFIN",
-    "observed_at": "2026-11-28T02:42:41.025160+00:00",
-    "compiled_at": "2026-11-28T05:03:18.994388+00:00",
+    "observed_at": "2026-11-29T22:40:17.935917+00:00",
+    "compiled_at": "2026-11-29T23:02:55.018523+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -476,9 +476,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-11-28T05:03:18.994388+00:00",
-        "last_observation": "2026-11-28T02:42:41.025160+00:00",
-        "drift_cycles": 388
+        "compiled_at": "2026-11-29T23:02:55.018523+00:00",
+        "last_observation": "2026-11-29T22:40:17.935917+00:00",
+        "drift_cycles": 391
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -640,7 +640,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.1607,
+        "value": 0.1044,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -766,7 +766,7 @@
         "entity_id": "BAFIN",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.1607,
+        "magnitude": 0.1044,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -873,7 +873,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:37c25a71f7d6d3fe9066c34e13293ff8c2792e25b7f495b0461a758f19a7d323"
+    "snapshot_id": "sha256:70cba022c8e4b32c6c8673f84194646689beef60de7e3a9cefca2846497003ba"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -912,24 +912,24 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:37c25a71f7d6d3fe9066c34e13293ff8c2792e25b7f495b0461a758f19a7d323",
-  "projection_compiled_at": "2026-11-28T05:03:19.123850+00:00",
+  "source_snapshot_id": "sha256:70cba022c8e4b32c6c8673f84194646689beef60de7e3a9cefca2846497003ba",
+  "projection_compiled_at": "2026-11-29T23:02:55.104700+00:00",
   "freshness": {
-    "source_observed_at": "2026-11-28T02:42:41.025160+00:00",
-    "projection_compiled_at": "2026-11-28T05:03:19.123850+00:00",
-    "age_seconds": 8438,
+    "source_observed_at": "2026-11-29T22:40:17.935917+00:00",
+    "projection_compiled_at": "2026-11-29T23:02:55.104700+00:00",
+    "age_seconds": 1357,
     "status": "CURRENT",
     "relative_to": "projection_compiled_at"
   },
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:37c25a71f7d6d3fe9066c34e13293ff8c2792e25b7f495b0461a758f19a7d323",
-    "compiled_at": "2026-11-28T05:03:19.123850+00:00",
+    "source_snapshot_id": "sha256:70cba022c8e4b32c6c8673f84194646689beef60de7e3a9cefca2846497003ba",
+    "compiled_at": "2026-11-29T23:02:55.104700+00:00",
     "freshness": {
-      "source_observed_at": "2026-11-28T02:42:41.025160+00:00",
-      "projection_compiled_at": "2026-11-28T05:03:19.123850+00:00",
-      "age_seconds": 8438,
+      "source_observed_at": "2026-11-29T22:40:17.935917+00:00",
+      "projection_compiled_at": "2026-11-29T23:02:55.104700+00:00",
+      "age_seconds": 1357,
       "status": "CURRENT",
       "relative_to": "projection_compiled_at"
     },
@@ -1002,7 +1002,7 @@
       }
     ],
     "state": {
-      "observed_at": "2026-11-28T02:42:41.025160+00:00",
+      "observed_at": "2026-11-29T22:40:17.935917+00:00",
       "snapshot_role": "PROSPECTIVE_SNAPSHOT",
       "identity_contract": "geniusflow.observer_identity.v1",
       "t0_labeled": false
@@ -1032,9 +1032,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-11-28T05:03:18.994388+00:00",
-          "last_observation": "2026-11-28T02:42:41.025160+00:00",
-          "drift_cycles": 388
+          "compiled_at": "2026-11-29T23:02:55.018523+00:00",
+          "last_observation": "2026-11-29T22:40:17.935917+00:00",
+          "drift_cycles": 391
         },
         "reason": null,
         "family": "observation_age",
@@ -1209,9 +1209,9 @@
     "observation_clock": {
       "entity": "BAFIN",
       "first_prospective_observation": "2026-08-25T03:36:59.377443+00:00",
-      "latest_prospective_observation": "2026-11-28T02:42:41.025160+00:00",
-      "n_prospective_snapshots": 330,
-      "identity_comparable_transitions": 323,
+      "latest_prospective_observation": "2026-11-29T22:40:17.935917+00:00",
+      "n_prospective_snapshots": 333,
+      "identity_comparable_transitions": 326,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
