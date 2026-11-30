@@ -1,11 +1,11 @@
 {
   "entity": "PENDLE",
   "node": "34539544",
-  "compiled_at": "2026-11-30T17:12:50.798652+00:00",
-  "digest": "sha256:ae00c41d9e44da4ccc0c50a597e759291146f2a76af2ab6f96b54d2732e32e31",
+  "compiled_at": "2026-11-30T20:02:14.461726+00:00",
+  "digest": "sha256:9d05384658212968350a25b11e0816263c021ba095d85a98033b338732daf6b5",
   "own_numbers": {
-    "phi_s": 3.2362,
-    "kappa": 0.1039,
+    "phi_s": 1.6181,
+    "kappa": 0.1042,
     "mass": 0.0348,
     "power": null,
     "extraction": null,
@@ -53,12 +53,12 @@
   "role_participations": [],
   "monetary_position": null,
   "drift": {
-    "level": "flag",
-    "headline": "phi_s +100% over 354 cycles",
-    "cycles": 354,
+    "level": "watch",
+    "headline": "kappa -0.217 over 355 cycles",
+    "cycles": 355,
     "delta_last_cycle": {
-      "phi_s": 1.6181,
-      "kappa": 0.0558
+      "phi_s": -1.6181,
+      "kappa": 0.0003
     }
   },
   "network_plugs": {
@@ -172,10 +172,10 @@
     "cite_class": "citeable",
     "source": "srr_grounding_defillama",
     "wire": "srr_sensor",
-    "ts": "2026-11-30T16:09:47.299432+00:00",
+    "ts": "2026-11-30T19:37:00.621567+00:00",
     "write_reason": "srr_grounded_primary_aum",
     "source_url": null,
-    "vault_row_ref": "sensor:srr_sensor:PENDLE:2026-11-30T16:09:47.299432+00:00",
+    "vault_row_ref": "sensor:srr_sensor:PENDLE:2026-11-30T19:37:00.621567+00:00",
     "sensor_id": null,
     "surge_domain": "progression",
     "sigma_key": "sigma_progression",
@@ -207,8 +207,8 @@
   "field_state": {
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "PENDLE",
-    "observed_at": "2026-11-30T16:09:47.299432+00:00",
-    "compiled_at": "2026-11-30T17:12:50.798652+00:00",
+    "observed_at": "2026-11-30T19:37:00.621567+00:00",
+    "compiled_at": "2026-11-30T20:02:14.461726+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -360,9 +360,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-11-30T17:12:50.798652+00:00",
-        "last_observation": "2026-11-30T16:09:47.299432+00:00",
-        "drift_cycles": 354
+        "compiled_at": "2026-11-30T20:02:14.461726+00:00",
+        "last_observation": "2026-11-30T19:37:00.621567+00:00",
+        "drift_cycles": 355
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -498,7 +498,7 @@
     "relationships": [],
     "metric_outputs": {
       "phi_s": {
-        "value": 3.2362,
+        "value": 1.6181,
         "unit": "dimensionless_index",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -515,7 +515,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.1039,
+        "value": 0.1042,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -587,7 +587,7 @@
         "entity_id": "PENDLE",
         "value_path": "own_numbers.phi_s",
         "display_glyph": "\u03a6_S",
-        "magnitude": 3.2362,
+        "magnitude": 1.6181,
         "kind": "derived",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -641,7 +641,7 @@
         "entity_id": "PENDLE",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.1039,
+        "magnitude": 0.1042,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -748,7 +748,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:283ad3e471f0c2d3837c15ff96cf58e5f9ccce78dad0e273b013885672e58314"
+    "snapshot_id": "sha256:989dfe1feb3dc3030bb949437f74efd8e9a497a3400e2d726695d27f9d88abf2"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -787,24 +787,24 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:283ad3e471f0c2d3837c15ff96cf58e5f9ccce78dad0e273b013885672e58314",
-  "projection_compiled_at": "2026-11-30T17:12:51.033333+00:00",
+  "source_snapshot_id": "sha256:989dfe1feb3dc3030bb949437f74efd8e9a497a3400e2d726695d27f9d88abf2",
+  "projection_compiled_at": "2026-11-30T20:02:14.553461+00:00",
   "freshness": {
-    "source_observed_at": "2026-11-30T16:09:47.299432+00:00",
-    "projection_compiled_at": "2026-11-30T17:12:51.033333+00:00",
-    "age_seconds": 3783,
+    "source_observed_at": "2026-11-30T19:37:00.621567+00:00",
+    "projection_compiled_at": "2026-11-30T20:02:14.553461+00:00",
+    "age_seconds": 1513,
     "status": "CURRENT",
     "relative_to": "projection_compiled_at"
   },
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:283ad3e471f0c2d3837c15ff96cf58e5f9ccce78dad0e273b013885672e58314",
-    "compiled_at": "2026-11-30T17:12:51.033333+00:00",
+    "source_snapshot_id": "sha256:989dfe1feb3dc3030bb949437f74efd8e9a497a3400e2d726695d27f9d88abf2",
+    "compiled_at": "2026-11-30T20:02:14.553461+00:00",
     "freshness": {
-      "source_observed_at": "2026-11-30T16:09:47.299432+00:00",
-      "projection_compiled_at": "2026-11-30T17:12:51.033333+00:00",
-      "age_seconds": 3783,
+      "source_observed_at": "2026-11-30T19:37:00.621567+00:00",
+      "projection_compiled_at": "2026-11-30T20:02:14.553461+00:00",
+      "age_seconds": 1513,
       "status": "CURRENT",
       "relative_to": "projection_compiled_at"
     },
@@ -877,7 +877,7 @@
       }
     ],
     "state": {
-      "observed_at": "2026-11-30T16:09:47.299432+00:00",
+      "observed_at": "2026-11-30T19:37:00.621567+00:00",
       "snapshot_role": "PROSPECTIVE_SNAPSHOT",
       "identity_contract": "geniusflow.observer_identity.v1",
       "t0_labeled": false
@@ -902,9 +902,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-11-30T17:12:50.798652+00:00",
-          "last_observation": "2026-11-30T16:09:47.299432+00:00",
-          "drift_cycles": 354
+          "compiled_at": "2026-11-30T20:02:14.461726+00:00",
+          "last_observation": "2026-11-30T19:37:00.621567+00:00",
+          "drift_cycles": 355
         },
         "reason": null,
         "family": "observation_age",
@@ -1025,9 +1025,9 @@
     "observation_clock": {
       "entity": "PENDLE",
       "first_prospective_observation": "2026-08-25T03:36:24.024037+00:00",
-      "latest_prospective_observation": "2026-11-30T16:09:47.299432+00:00",
-      "n_prospective_snapshots": 341,
-      "identity_comparable_transitions": 335,
+      "latest_prospective_observation": "2026-11-30T19:37:00.621567+00:00",
+      "n_prospective_snapshots": 342,
+      "identity_comparable_transitions": 336,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
