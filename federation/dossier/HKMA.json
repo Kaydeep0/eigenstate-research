@@ -1,11 +1,11 @@
 {
   "entity": "HKMA",
   "node": "34539544",
-  "compiled_at": "2026-11-30T06:01:32.208211+00:00",
-  "digest": "sha256:a16040823852bfa1ebe7e4591866f4c52f680e5e23271d26289188af90a350a6",
+  "compiled_at": "2026-11-30T16:33:04.054801+00:00",
+  "digest": "sha256:710b74fb26dcef650852c15d2b07d34a1d7b1e41d49cfa323f3cc2a200556bf9",
   "own_numbers": {
-    "phi_s": 1.6821,
-    "kappa": 0.0481,
+    "phi_s": 0.064,
+    "kappa": 0.1039,
     "mass": 0.104053,
     "power": null,
     "extraction": null,
@@ -99,12 +99,12 @@
     "well": "fiat"
   },
   "drift": {
-    "level": "flag",
-    "headline": "phi_s +2528% over 393 cycles",
-    "cycles": 393,
+    "level": "steady",
+    "headline": null,
+    "cycles": 394,
     "delta_last_cycle": {
-      "phi_s": 0.0,
-      "kappa": -0.1277,
+      "phi_s": -1.6181,
+      "kappa": 0.0558,
       "memory_mass": 0.0,
       "boundary_score": 0.0
     }
@@ -118,7 +118,7 @@
         "status": "live",
         "series_id": "GDP",
         "label": "hk_regulatory_gdp_proxy",
-        "last_observed_at": "2026-11-30T05:35:12.723731+00:00",
+        "last_observed_at": "2026-11-30T16:09:24.982286+00:00",
         "note": "fredgraph.csv at feed request time; parkash macro via population_field"
       }
     ],
@@ -271,7 +271,7 @@
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "HKMA",
     "observed_at": "2026-11-30T02:07:42.520252+00:00",
-    "compiled_at": "2026-11-30T06:01:32.208211+00:00",
+    "compiled_at": "2026-11-30T16:33:04.054801+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -445,9 +445,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-11-30T06:01:32.208211+00:00",
+        "compiled_at": "2026-11-30T16:33:04.054801+00:00",
         "last_observation": "2026-11-30T02:07:42.520252+00:00",
-        "drift_cycles": 393
+        "drift_cycles": 394
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -600,7 +600,7 @@
     ],
     "metric_outputs": {
       "phi_s": {
-        "value": 1.6821,
+        "value": 0.064,
         "unit": "dimensionless_index",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -617,7 +617,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.0481,
+        "value": 0.1039,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -665,7 +665,7 @@
         "phi_s_label": {
           "generator": "engine.dispatch.content_adapter._phi_s_label",
           "status": "DERIVED",
-          "value": "high pressure"
+          "value": "low pressure"
         },
         "kappa_living_zone": {
           "generator": "engine.node.equation_constants.KAPPA_LIVING_ZONE",
@@ -689,7 +689,7 @@
         "entity_id": "HKMA",
         "value_path": "own_numbers.phi_s",
         "display_glyph": "\u03a6_S",
-        "magnitude": 1.6821,
+        "magnitude": 0.064,
         "kind": "derived",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -743,7 +743,7 @@
         "entity_id": "HKMA",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.0481,
+        "magnitude": 0.1039,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -850,7 +850,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:1ecb5976a74f8c116a7dec2f6ef885fd68ee9b9c7b24053bc1a9c1919637e3da"
+    "snapshot_id": "sha256:0431a04b8f5dc64af6be7154d603f67b38db3d973fb466826bd1124a448cd380"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -889,24 +889,24 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:1ecb5976a74f8c116a7dec2f6ef885fd68ee9b9c7b24053bc1a9c1919637e3da",
-  "projection_compiled_at": "2026-11-30T06:01:32.298089+00:00",
+  "source_snapshot_id": "sha256:0431a04b8f5dc64af6be7154d603f67b38db3d973fb466826bd1124a448cd380",
+  "projection_compiled_at": "2026-11-30T16:33:04.202843+00:00",
   "freshness": {
     "source_observed_at": "2026-11-30T02:07:42.520252+00:00",
-    "projection_compiled_at": "2026-11-30T06:01:32.298089+00:00",
-    "age_seconds": 14029,
+    "projection_compiled_at": "2026-11-30T16:33:04.202843+00:00",
+    "age_seconds": 51921,
     "status": "CURRENT",
     "relative_to": "projection_compiled_at"
   },
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:1ecb5976a74f8c116a7dec2f6ef885fd68ee9b9c7b24053bc1a9c1919637e3da",
-    "compiled_at": "2026-11-30T06:01:32.298089+00:00",
+    "source_snapshot_id": "sha256:0431a04b8f5dc64af6be7154d603f67b38db3d973fb466826bd1124a448cd380",
+    "compiled_at": "2026-11-30T16:33:04.202843+00:00",
     "freshness": {
       "source_observed_at": "2026-11-30T02:07:42.520252+00:00",
-      "projection_compiled_at": "2026-11-30T06:01:32.298089+00:00",
-      "age_seconds": 14029,
+      "projection_compiled_at": "2026-11-30T16:33:04.202843+00:00",
+      "age_seconds": 51921,
       "status": "CURRENT",
       "relative_to": "projection_compiled_at"
     },
@@ -1009,9 +1009,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-11-30T06:01:32.208211+00:00",
+          "compiled_at": "2026-11-30T16:33:04.054801+00:00",
           "last_observation": "2026-11-30T02:07:42.520252+00:00",
-          "drift_cycles": 393
+          "drift_cycles": 394
         },
         "reason": null,
         "family": "observation_age",
@@ -1209,8 +1209,8 @@
       "entity": "HKMA",
       "first_prospective_observation": "2026-08-25T03:37:02.044507+00:00",
       "latest_prospective_observation": "2026-11-30T02:07:42.520252+00:00",
-      "n_prospective_snapshots": 329,
-      "identity_comparable_transitions": 324,
+      "n_prospective_snapshots": 330,
+      "identity_comparable_transitions": 325,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
@@ -1248,7 +1248,7 @@
           "phi_s_label": {
             "generator": "engine.dispatch.content_adapter._phi_s_label",
             "status": "DERIVED",
-            "value": "high pressure"
+            "value": "low pressure"
           },
           "kappa_living_zone": {
             "generator": "engine.node.equation_constants.KAPPA_LIVING_ZONE",
