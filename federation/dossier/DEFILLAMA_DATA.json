@@ -1,11 +1,11 @@
 {
   "entity": "DEFILLAMA_DATA",
   "node": "34539544",
-  "compiled_at": "2026-12-01T20:12:17.513717+00:00",
-  "digest": "sha256:07d12c29ff051b424649e4b731fb6f2e3598925508ea18b18ba09f2b8aac5a24",
+  "compiled_at": "2026-12-01T20:45:30.275985+00:00",
+  "digest": "sha256:557db1852b8fa4f89f056eb5c55537ace1469676b7ba30bb75c4a0b5b76ad038",
   "own_numbers": {
     "phi_s": 0.02,
-    "kappa": 0.1654,
+    "kappa": -0.0249,
     "mass": 0.0348,
     "power": null,
     "extraction": null,
@@ -67,12 +67,12 @@
     "well": "fiat"
   },
   "drift": {
-    "level": "watch",
-    "headline": "kappa +0.141 over 396 cycles",
-    "cycles": 396,
+    "level": "steady",
+    "headline": null,
+    "cycles": 397,
     "delta_last_cycle": {
       "phi_s": 0.0,
-      "kappa": 0.0612,
+      "kappa": -0.1903,
       "boundary_score": 0.0
     }
   },
@@ -221,7 +221,7 @@
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "DEFILLAMA_DATA",
     "observed_at": null,
-    "compiled_at": "2026-12-01T20:12:17.513717+00:00",
+    "compiled_at": "2026-12-01T20:45:30.275985+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -395,9 +395,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-12-01T20:12:17.513717+00:00",
+        "compiled_at": "2026-12-01T20:45:30.275985+00:00",
         "last_observation": null,
-        "drift_cycles": 396
+        "drift_cycles": 397
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -567,7 +567,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.1654,
+        "value": -0.0249,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -693,7 +693,7 @@
         "entity_id": "DEFILLAMA_DATA",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.1654,
+        "magnitude": -0.0249,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -800,7 +800,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:20c8c5567dfe493fee7bc199c42841bd14ece13bbb3ca6ad55b051569a6f23b8"
+    "snapshot_id": "sha256:6405b0e59535ea3f9558cfc35bcc140f1593245592a5281c59395c0b41d0454c"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -839,11 +839,11 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:20c8c5567dfe493fee7bc199c42841bd14ece13bbb3ca6ad55b051569a6f23b8",
-  "projection_compiled_at": "2026-12-01T20:12:17.737233+00:00",
+  "source_snapshot_id": "sha256:6405b0e59535ea3f9558cfc35bcc140f1593245592a5281c59395c0b41d0454c",
+  "projection_compiled_at": "2026-12-01T20:45:30.362179+00:00",
   "freshness": {
     "source_observed_at": null,
-    "projection_compiled_at": "2026-12-01T20:12:17.737233+00:00",
+    "projection_compiled_at": "2026-12-01T20:45:30.362179+00:00",
     "age_seconds": null,
     "status": "UNKNOWN",
     "relative_to": "projection_compiled_at"
@@ -851,11 +851,11 @@
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:20c8c5567dfe493fee7bc199c42841bd14ece13bbb3ca6ad55b051569a6f23b8",
-    "compiled_at": "2026-12-01T20:12:17.737233+00:00",
+    "source_snapshot_id": "sha256:6405b0e59535ea3f9558cfc35bcc140f1593245592a5281c59395c0b41d0454c",
+    "compiled_at": "2026-12-01T20:45:30.362179+00:00",
     "freshness": {
       "source_observed_at": null,
-      "projection_compiled_at": "2026-12-01T20:12:17.737233+00:00",
+      "projection_compiled_at": "2026-12-01T20:45:30.362179+00:00",
       "age_seconds": null,
       "status": "UNKNOWN",
       "relative_to": "projection_compiled_at"
@@ -959,9 +959,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-12-01T20:12:17.513717+00:00",
+          "compiled_at": "2026-12-01T20:45:30.275985+00:00",
           "last_observation": null,
-          "drift_cycles": 396
+          "drift_cycles": 397
         },
         "reason": null,
         "family": "observation_age",
@@ -1127,8 +1127,8 @@
       "entity": "DEFILLAMA_DATA",
       "first_prospective_observation": null,
       "latest_prospective_observation": null,
-      "n_prospective_snapshots": 330,
-      "identity_comparable_transitions": 325,
+      "n_prospective_snapshots": 331,
+      "identity_comparable_transitions": 326,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
