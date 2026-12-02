@@ -1,11 +1,11 @@
 {
   "entity": "GAP_CUSTODY_RISK",
   "node": "34539544",
-  "compiled_at": "2026-12-01T23:10:16.169014+00:00",
-  "digest": "sha256:3a5f1a8bdb6af0282bd32001dfb3dca77a9bbd10f78008fe05651f4ac7f5f925",
+  "compiled_at": "2026-12-02T00:13:47.988093+00:00",
+  "digest": "sha256:616bfbbb5036f7e4beda067d03cd8b94e56461544f931e17fbb9fc1084b7ef83",
   "own_numbers": {
     "phi_s": 0.0,
-    "kappa": -0.0249,
+    "kappa": 0.1583,
     "mass": 0.0348,
     "power": null,
     "extraction": null,
@@ -62,12 +62,12 @@
     "well": "fiat"
   },
   "drift": {
-    "level": "steady",
-    "headline": null,
-    "cycles": 397,
+    "level": "watch",
+    "headline": "kappa +0.146 over 398 cycles",
+    "cycles": 398,
     "delta_last_cycle": {
       "phi_s": 0.0,
-      "kappa": -0.1903,
+      "kappa": 0.1832,
       "boundary_score": 0.0
     }
   },
@@ -150,7 +150,7 @@
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "GAP_CUSTODY_RISK",
     "observed_at": null,
-    "compiled_at": "2026-12-01T23:10:16.169014+00:00",
+    "compiled_at": "2026-12-02T00:13:47.988093+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -252,9 +252,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-12-01T23:10:16.169014+00:00",
+        "compiled_at": "2026-12-02T00:13:47.988093+00:00",
         "last_observation": null,
-        "drift_cycles": 397
+        "drift_cycles": 398
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -352,7 +352,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": -0.0249,
+        "value": 0.1583,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -478,7 +478,7 @@
         "entity_id": "GAP_CUSTODY_RISK",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": -0.0249,
+        "magnitude": 0.1583,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -585,7 +585,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:4c2d219ffcd20c8f79f393c65bd5d34368dbc0b3b5bc9f8e601eb7ff89433e9b"
+    "snapshot_id": "sha256:fda7777f461290ff63b1be163bc46e02a2cb26fc8faab4e03bc70bede73e1048"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -624,11 +624,11 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:4c2d219ffcd20c8f79f393c65bd5d34368dbc0b3b5bc9f8e601eb7ff89433e9b",
-  "projection_compiled_at": "2026-12-01T23:10:16.508726+00:00",
+  "source_snapshot_id": "sha256:fda7777f461290ff63b1be163bc46e02a2cb26fc8faab4e03bc70bede73e1048",
+  "projection_compiled_at": "2026-12-02T00:13:48.121069+00:00",
   "freshness": {
     "source_observed_at": null,
-    "projection_compiled_at": "2026-12-01T23:10:16.508726+00:00",
+    "projection_compiled_at": "2026-12-02T00:13:48.121069+00:00",
     "age_seconds": null,
     "status": "UNKNOWN",
     "relative_to": "projection_compiled_at"
@@ -636,11 +636,11 @@
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:4c2d219ffcd20c8f79f393c65bd5d34368dbc0b3b5bc9f8e601eb7ff89433e9b",
-    "compiled_at": "2026-12-01T23:10:16.508726+00:00",
+    "source_snapshot_id": "sha256:fda7777f461290ff63b1be163bc46e02a2cb26fc8faab4e03bc70bede73e1048",
+    "compiled_at": "2026-12-02T00:13:48.121069+00:00",
     "freshness": {
       "source_observed_at": null,
-      "projection_compiled_at": "2026-12-01T23:10:16.508726+00:00",
+      "projection_compiled_at": "2026-12-02T00:13:48.121069+00:00",
       "age_seconds": null,
       "status": "UNKNOWN",
       "relative_to": "projection_compiled_at"
@@ -680,9 +680,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-12-01T23:10:16.169014+00:00",
+          "compiled_at": "2026-12-02T00:13:47.988093+00:00",
           "last_observation": null,
-          "drift_cycles": 397
+          "drift_cycles": 398
         },
         "reason": null,
         "family": "observation_age",
@@ -827,8 +827,8 @@
       "entity": "GAP_CUSTODY_RISK",
       "first_prospective_observation": null,
       "latest_prospective_observation": null,
-      "n_prospective_snapshots": 330,
-      "identity_comparable_transitions": 325,
+      "n_prospective_snapshots": 331,
+      "identity_comparable_transitions": 326,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
