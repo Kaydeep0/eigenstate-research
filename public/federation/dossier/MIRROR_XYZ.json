@@ -1,11 +1,11 @@
 {
   "entity": "MIRROR_XYZ",
   "node": "34539544",
-  "compiled_at": "2026-12-02T20:03:27.671964+00:00",
-  "digest": "sha256:526c27daaaed7066232efdccba3c7ffd5a0186d04534b16300bc759c8d25e3b4",
+  "compiled_at": "2026-12-02T21:05:01.927142+00:00",
+  "digest": "sha256:e75ea4042bd0f9d4d86cb24e7dfe2f8df7c228b3c01f01b49c7195e95bd2d824",
   "own_numbers": {
     "phi_s": 0.02,
-    "kappa": 0.1628,
+    "kappa": 0.1232,
     "mass": 0.0348,
     "power": null,
     "extraction": null,
@@ -72,12 +72,12 @@
     "well": "fiat"
   },
   "drift": {
-    "level": "watch",
-    "headline": "kappa +0.126 over 403 cycles",
-    "cycles": 403,
+    "level": "steady",
+    "headline": null,
+    "cycles": 404,
     "delta_last_cycle": {
       "phi_s": 0.0,
-      "kappa": 0.0001,
+      "kappa": -0.0396,
       "boundary_score": 0.0
     }
   },
@@ -226,7 +226,7 @@
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "MIRROR_XYZ",
     "observed_at": null,
-    "compiled_at": "2026-12-02T20:03:27.671964+00:00",
+    "compiled_at": "2026-12-02T21:05:01.927142+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -408,9 +408,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-12-02T20:03:27.671964+00:00",
+        "compiled_at": "2026-12-02T21:05:01.927142+00:00",
         "last_observation": null,
-        "drift_cycles": 403
+        "drift_cycles": 404
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -588,7 +588,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.1628,
+        "value": 0.1232,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -714,7 +714,7 @@
         "entity_id": "MIRROR_XYZ",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.1628,
+        "magnitude": 0.1232,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -821,7 +821,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:492df064c01551b77add85f56e04ed3ef482b329a55606c0c1ace33020ecbca6"
+    "snapshot_id": "sha256:e5614354b8f59a2b4a551e6eb22284a15e6e210431fc0f7da21bb52659112735"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -860,11 +860,11 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:492df064c01551b77add85f56e04ed3ef482b329a55606c0c1ace33020ecbca6",
-  "projection_compiled_at": "2026-12-02T20:03:27.811657+00:00",
+  "source_snapshot_id": "sha256:e5614354b8f59a2b4a551e6eb22284a15e6e210431fc0f7da21bb52659112735",
+  "projection_compiled_at": "2026-12-02T21:05:02.014438+00:00",
   "freshness": {
     "source_observed_at": null,
-    "projection_compiled_at": "2026-12-02T20:03:27.811657+00:00",
+    "projection_compiled_at": "2026-12-02T21:05:02.014438+00:00",
     "age_seconds": null,
     "status": "UNKNOWN",
     "relative_to": "projection_compiled_at"
@@ -872,11 +872,11 @@
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:492df064c01551b77add85f56e04ed3ef482b329a55606c0c1ace33020ecbca6",
-    "compiled_at": "2026-12-02T20:03:27.811657+00:00",
+    "source_snapshot_id": "sha256:e5614354b8f59a2b4a551e6eb22284a15e6e210431fc0f7da21bb52659112735",
+    "compiled_at": "2026-12-02T21:05:02.014438+00:00",
     "freshness": {
       "source_observed_at": null,
-      "projection_compiled_at": "2026-12-02T20:03:27.811657+00:00",
+      "projection_compiled_at": "2026-12-02T21:05:02.014438+00:00",
       "age_seconds": null,
       "status": "UNKNOWN",
       "relative_to": "projection_compiled_at"
@@ -980,9 +980,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-12-02T20:03:27.671964+00:00",
+          "compiled_at": "2026-12-02T21:05:01.927142+00:00",
           "last_observation": null,
-          "drift_cycles": 403
+          "drift_cycles": 404
         },
         "reason": null,
         "family": "observation_age",
@@ -1169,8 +1169,8 @@
       "entity": "MIRROR_XYZ",
       "first_prospective_observation": null,
       "latest_prospective_observation": null,
-      "n_prospective_snapshots": 335,
-      "identity_comparable_transitions": 330,
+      "n_prospective_snapshots": 336,
+      "identity_comparable_transitions": 331,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",

@@ -1,11 +1,11 @@
 {
   "entity": "CHAINLINK_ORACLES",
   "node": "34539544",
-  "compiled_at": "2026-12-02T20:03:06.505504+00:00",
-  "digest": "sha256:45dcf955921955a72c10f847f0125fb5687c14854eafa05aaaae6fdacef2d870",
+  "compiled_at": "2026-12-02T21:04:44.400818+00:00",
+  "digest": "sha256:3022ffd0b48988b40c6d2655fcd0932c48e4ac90cf931e842b06cbfb24d767b5",
   "own_numbers": {
     "phi_s": 0.02,
-    "kappa": 0.1628,
+    "kappa": 0.1232,
     "mass": 0.0348,
     "power": null,
     "extraction": null,
@@ -78,12 +78,12 @@
     "well": "fiat"
   },
   "drift": {
-    "level": "watch",
-    "headline": "kappa +0.114 over 403 cycles",
-    "cycles": 403,
+    "level": "steady",
+    "headline": null,
+    "cycles": 404,
     "delta_last_cycle": {
       "phi_s": 0.0,
-      "kappa": 0.0001,
+      "kappa": -0.0396,
       "boundary_score": 0.0
     }
   },
@@ -232,7 +232,7 @@
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "CHAINLINK_ORACLES",
     "observed_at": null,
-    "compiled_at": "2026-12-02T20:03:06.505504+00:00",
+    "compiled_at": "2026-12-02T21:04:44.400818+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -422,9 +422,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-12-02T20:03:06.505504+00:00",
+        "compiled_at": "2026-12-02T21:04:44.400818+00:00",
         "last_observation": null,
-        "drift_cycles": 403
+        "drift_cycles": 404
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -610,7 +610,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.1628,
+        "value": 0.1232,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -736,7 +736,7 @@
         "entity_id": "CHAINLINK_ORACLES",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.1628,
+        "magnitude": 0.1232,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -843,7 +843,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:bd19b16b23594bda82f6882db640f938f58aabd21e7b94f6a0d7df50c54f9ae4"
+    "snapshot_id": "sha256:f9226a58eee55a2e26121722c572bc81e13dd83f8d60e6963f32bc2903a56899"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -882,11 +882,11 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:bd19b16b23594bda82f6882db640f938f58aabd21e7b94f6a0d7df50c54f9ae4",
-  "projection_compiled_at": "2026-12-02T20:03:06.597135+00:00",
+  "source_snapshot_id": "sha256:f9226a58eee55a2e26121722c572bc81e13dd83f8d60e6963f32bc2903a56899",
+  "projection_compiled_at": "2026-12-02T21:04:44.488644+00:00",
   "freshness": {
     "source_observed_at": null,
-    "projection_compiled_at": "2026-12-02T20:03:06.597135+00:00",
+    "projection_compiled_at": "2026-12-02T21:04:44.488644+00:00",
     "age_seconds": null,
     "status": "UNKNOWN",
     "relative_to": "projection_compiled_at"
@@ -894,11 +894,11 @@
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:bd19b16b23594bda82f6882db640f938f58aabd21e7b94f6a0d7df50c54f9ae4",
-    "compiled_at": "2026-12-02T20:03:06.597135+00:00",
+    "source_snapshot_id": "sha256:f9226a58eee55a2e26121722c572bc81e13dd83f8d60e6963f32bc2903a56899",
+    "compiled_at": "2026-12-02T21:04:44.488644+00:00",
     "freshness": {
       "source_observed_at": null,
-      "projection_compiled_at": "2026-12-02T20:03:06.597135+00:00",
+      "projection_compiled_at": "2026-12-02T21:04:44.488644+00:00",
       "age_seconds": null,
       "status": "UNKNOWN",
       "relative_to": "projection_compiled_at"
@@ -1002,9 +1002,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-12-02T20:03:06.505504+00:00",
+          "compiled_at": "2026-12-02T21:04:44.400818+00:00",
           "last_observation": null,
-          "drift_cycles": 403
+          "drift_cycles": 404
         },
         "reason": null,
         "family": "observation_age",
@@ -1213,8 +1213,8 @@
       "entity": "CHAINLINK_ORACLES",
       "first_prospective_observation": null,
       "latest_prospective_observation": null,
-      "n_prospective_snapshots": 336,
-      "identity_comparable_transitions": 331,
+      "n_prospective_snapshots": 337,
+      "identity_comparable_transitions": 332,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
