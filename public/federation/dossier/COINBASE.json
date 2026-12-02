@@ -1,11 +1,11 @@
 {
   "entity": "COINBASE",
   "node": "34539544",
-  "compiled_at": "2026-12-02T05:12:39.894528+00:00",
-  "digest": "sha256:bd8aba2dff8f579b425497208a66a89f1e48421abce09869a80cf90286003ac3",
+  "compiled_at": "2026-12-02T07:13:26.776086+00:00",
+  "digest": "sha256:ae4c4fb19bda6e27a2b6582a4b84ae3a701f0d96c1370ef5edb9d1584a4bb0b4",
   "own_numbers": {
-    "phi_s": 6.5107,
-    "kappa": 0.1187,
+    "phi_s": 4.8926,
+    "kappa": 0.1636,
     "mass": 0.251771,
     "power": 0.3,
     "extraction": 28637632.750942,
@@ -191,11 +191,11 @@
   },
   "drift": {
     "level": "flag",
-    "headline": "phi_s +16855% over 399 cycles",
-    "cycles": 399,
+    "headline": "phi_s +12641% over 400 cycles",
+    "cycles": 400,
     "delta_last_cycle": {
       "phi_s": -1.6181,
-      "kappa": -0.0396,
+      "kappa": 0.0449,
       "power": 0.0,
       "extraction": 0.0,
       "boundary_score": 0.0
@@ -243,7 +243,7 @@
     ],
     "observation": {
       "source": "information_flow",
-      "last_observed_at": "2026-12-02T05:12:01.268375+00:00",
+      "last_observed_at": "2026-12-02T05:42:44.154057+00:00",
       "last_delta_i": 1.6181,
       "stale": false
     }
@@ -465,10 +465,10 @@
     "cite_class": "citeable",
     "source": "sec_edgar",
     "wire": "sec_entities",
-    "ts": "2026-12-02T03:19:19.745018+00:00",
+    "ts": "2026-12-02T06:47:44.562973+00:00",
     "write_reason": "change_670.5pct",
     "source_url": null,
-    "vault_row_ref": "vault:120:COINBASE:sec_edgar:2026-12-02T03:19:19.745018+00:00",
+    "vault_row_ref": "vault:120:COINBASE:sec_edgar:2026-12-02T06:47:44.562973+00:00",
     "sensor_id": null,
     "surge_domain": "progression",
     "sigma_key": "sigma_progression",
@@ -500,8 +500,8 @@
   "field_state": {
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "COINBASE",
-    "observed_at": "2026-12-02T03:19:19.745018+00:00",
-    "compiled_at": "2026-12-02T05:12:39.894528+00:00",
+    "observed_at": "2026-12-02T06:47:44.562973+00:00",
+    "compiled_at": "2026-12-02T07:13:26.776086+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -806,9 +806,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-12-02T05:12:39.894528+00:00",
-        "last_observation": "2026-12-02T03:19:19.745018+00:00",
-        "drift_cycles": 399
+        "compiled_at": "2026-12-02T07:13:26.776086+00:00",
+        "last_observation": "2026-12-02T06:47:44.562973+00:00",
+        "drift_cycles": 400
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -1085,7 +1085,7 @@
     ],
     "metric_outputs": {
       "phi_s": {
-        "value": 6.5107,
+        "value": 4.8926,
         "unit": "dimensionless_index",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -1102,7 +1102,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.1187,
+        "value": 0.1636,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -1150,7 +1150,7 @@
         "phi_s_label": {
           "generator": "engine.dispatch.content_adapter._phi_s_label",
           "status": "DERIVED",
-          "value": "critical pressure"
+          "value": "high pressure"
         },
         "kappa_living_zone": {
           "generator": "engine.node.equation_constants.KAPPA_LIVING_ZONE",
@@ -1174,7 +1174,7 @@
         "entity_id": "COINBASE",
         "value_path": "own_numbers.phi_s",
         "display_glyph": "\u03a6_S",
-        "magnitude": 6.5107,
+        "magnitude": 4.8926,
         "kind": "derived",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -1228,7 +1228,7 @@
         "entity_id": "COINBASE",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.1187,
+        "magnitude": 0.1636,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -1335,7 +1335,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:54e498594182b8262ff92cde5776e07d93a196cde7929581f39236e41e6b3720"
+    "snapshot_id": "sha256:bbff1f5b241752a31d22f59cb99089aa69ba51aa1d358ca55099640721068819"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -1374,24 +1374,24 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:54e498594182b8262ff92cde5776e07d93a196cde7929581f39236e41e6b3720",
-  "projection_compiled_at": "2026-12-02T05:12:40.345032+00:00",
+  "source_snapshot_id": "sha256:bbff1f5b241752a31d22f59cb99089aa69ba51aa1d358ca55099640721068819",
+  "projection_compiled_at": "2026-12-02T07:13:26.878288+00:00",
   "freshness": {
-    "source_observed_at": "2026-12-02T03:19:19.745018+00:00",
-    "projection_compiled_at": "2026-12-02T05:12:40.345032+00:00",
-    "age_seconds": 6800,
+    "source_observed_at": "2026-12-02T06:47:44.562973+00:00",
+    "projection_compiled_at": "2026-12-02T07:13:26.878288+00:00",
+    "age_seconds": 1542,
     "status": "CURRENT",
     "relative_to": "projection_compiled_at"
   },
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:54e498594182b8262ff92cde5776e07d93a196cde7929581f39236e41e6b3720",
-    "compiled_at": "2026-12-02T05:12:40.345032+00:00",
+    "source_snapshot_id": "sha256:bbff1f5b241752a31d22f59cb99089aa69ba51aa1d358ca55099640721068819",
+    "compiled_at": "2026-12-02T07:13:26.878288+00:00",
     "freshness": {
-      "source_observed_at": "2026-12-02T03:19:19.745018+00:00",
-      "projection_compiled_at": "2026-12-02T05:12:40.345032+00:00",
-      "age_seconds": 6800,
+      "source_observed_at": "2026-12-02T06:47:44.562973+00:00",
+      "projection_compiled_at": "2026-12-02T07:13:26.878288+00:00",
+      "age_seconds": 1542,
       "status": "CURRENT",
       "relative_to": "projection_compiled_at"
     },
@@ -1524,7 +1524,7 @@
       }
     ],
     "state": {
-      "observed_at": "2026-12-02T03:19:19.745018+00:00",
+      "observed_at": "2026-12-02T06:47:44.562973+00:00",
       "snapshot_role": "PROSPECTIVE_SNAPSHOT",
       "identity_contract": "geniusflow.observer_identity.v1",
       "t0_labeled": false
@@ -1561,9 +1561,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-12-02T05:12:39.894528+00:00",
-          "last_observation": "2026-12-02T03:19:19.745018+00:00",
-          "drift_cycles": 399
+          "compiled_at": "2026-12-02T07:13:26.776086+00:00",
+          "last_observation": "2026-12-02T06:47:44.562973+00:00",
+          "drift_cycles": 400
         },
         "reason": null,
         "family": "observation_age",
@@ -1928,9 +1928,9 @@
     "observation_clock": {
       "entity": "COINBASE",
       "first_prospective_observation": "2026-08-25T03:36:54.293952+00:00",
-      "latest_prospective_observation": "2026-12-02T03:19:19.745018+00:00",
-      "n_prospective_snapshots": 357,
-      "identity_comparable_transitions": 346,
+      "latest_prospective_observation": "2026-12-02T06:47:44.562973+00:00",
+      "n_prospective_snapshots": 358,
+      "identity_comparable_transitions": 347,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
@@ -1968,7 +1968,7 @@
           "phi_s_label": {
             "generator": "engine.dispatch.content_adapter._phi_s_label",
             "status": "DERIVED",
-            "value": "critical pressure"
+            "value": "high pressure"
           },
           "kappa_living_zone": {
             "generator": "engine.node.equation_constants.KAPPA_LIVING_ZONE",
