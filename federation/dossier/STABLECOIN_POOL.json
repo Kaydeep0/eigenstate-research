@@ -1,11 +1,11 @@
 {
   "entity": "STABLECOIN_POOL",
   "node": "34539544",
-  "compiled_at": "2026-12-02T02:13:16.568285+00:00",
-  "digest": "sha256:d4a0f20176c143b682cc3701ea4493c0ee98ce966dfb4b9210ede5f0465cb2bf",
+  "compiled_at": "2026-12-02T03:42:08.545629+00:00",
+  "digest": "sha256:be6080ec792ef62dd5328de691b1702aa5ce691861b953f796def1f5820fe818",
   "own_numbers": {
-    "phi_s": 1.6448,
-    "kappa": 0.1583,
+    "phi_s": 0.0267,
+    "kappa": 0.1187,
     "mass": 0.120592,
     "power": 0.01,
     "extraction": 65575.384615,
@@ -162,11 +162,11 @@
   },
   "drift": {
     "level": "flag",
-    "headline": "phi_s +6060% over 398 cycles",
-    "cycles": 398,
+    "headline": "extraction +87% over 399 cycles",
+    "cycles": 399,
     "delta_last_cycle": {
-      "phi_s": 1.6181,
-      "kappa": 0.1832,
+      "phi_s": -1.6181,
+      "kappa": -0.0396,
       "power": 0.0,
       "extraction": 0.0,
       "boundary_score": 0.0
@@ -359,7 +359,7 @@
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "STABLECOIN_POOL",
     "observed_at": null,
-    "compiled_at": "2026-12-02T02:13:16.568285+00:00",
+    "compiled_at": "2026-12-02T03:42:08.545629+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -622,9 +622,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-12-02T02:13:16.568285+00:00",
+        "compiled_at": "2026-12-02T03:42:08.545629+00:00",
         "last_observation": null,
-        "drift_cycles": 398
+        "drift_cycles": 399
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -859,7 +859,7 @@
     ],
     "metric_outputs": {
       "phi_s": {
-        "value": 1.6448,
+        "value": 0.0267,
         "unit": "dimensionless_index",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -876,7 +876,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.1583,
+        "value": 0.1187,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -924,7 +924,7 @@
         "phi_s_label": {
           "generator": "engine.dispatch.content_adapter._phi_s_label",
           "status": "DERIVED",
-          "value": "high pressure"
+          "value": "near equilibrium"
         },
         "kappa_living_zone": {
           "generator": "engine.node.equation_constants.KAPPA_LIVING_ZONE",
@@ -948,7 +948,7 @@
         "entity_id": "STABLECOIN_POOL",
         "value_path": "own_numbers.phi_s",
         "display_glyph": "\u03a6_S",
-        "magnitude": 1.6448,
+        "magnitude": 0.0267,
         "kind": "derived",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -1002,7 +1002,7 @@
         "entity_id": "STABLECOIN_POOL",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.1583,
+        "magnitude": 0.1187,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -1109,7 +1109,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:6cd937589111ba46f286dc10115d6c8ec8cccde29c33d0e818e57a4dc159576a"
+    "snapshot_id": "sha256:3328769fc9ef90b5773d7a6466ded00ed81fea0a98894bee8d928a1d5526915f"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -1148,11 +1148,11 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:6cd937589111ba46f286dc10115d6c8ec8cccde29c33d0e818e57a4dc159576a",
-  "projection_compiled_at": "2026-12-02T02:13:16.801998+00:00",
+  "source_snapshot_id": "sha256:3328769fc9ef90b5773d7a6466ded00ed81fea0a98894bee8d928a1d5526915f",
+  "projection_compiled_at": "2026-12-02T03:42:08.697467+00:00",
   "freshness": {
     "source_observed_at": null,
-    "projection_compiled_at": "2026-12-02T02:13:16.801998+00:00",
+    "projection_compiled_at": "2026-12-02T03:42:08.697467+00:00",
     "age_seconds": null,
     "status": "UNKNOWN",
     "relative_to": "projection_compiled_at"
@@ -1160,11 +1160,11 @@
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:6cd937589111ba46f286dc10115d6c8ec8cccde29c33d0e818e57a4dc159576a",
-    "compiled_at": "2026-12-02T02:13:16.801998+00:00",
+    "source_snapshot_id": "sha256:3328769fc9ef90b5773d7a6466ded00ed81fea0a98894bee8d928a1d5526915f",
+    "compiled_at": "2026-12-02T03:42:08.697467+00:00",
     "freshness": {
       "source_observed_at": null,
-      "projection_compiled_at": "2026-12-02T02:13:16.801998+00:00",
+      "projection_compiled_at": "2026-12-02T03:42:08.697467+00:00",
       "age_seconds": null,
       "status": "UNKNOWN",
       "relative_to": "projection_compiled_at"
@@ -1317,9 +1317,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-12-02T02:13:16.568285+00:00",
+          "compiled_at": "2026-12-02T03:42:08.545629+00:00",
           "last_observation": null,
-          "drift_cycles": 398
+          "drift_cycles": 399
         },
         "reason": null,
         "family": "observation_age",
@@ -1622,8 +1622,8 @@
       "entity": "STABLECOIN_POOL",
       "first_prospective_observation": null,
       "latest_prospective_observation": null,
-      "n_prospective_snapshots": 330,
-      "identity_comparable_transitions": 324,
+      "n_prospective_snapshots": 331,
+      "identity_comparable_transitions": 325,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
@@ -1661,7 +1661,7 @@
           "phi_s_label": {
             "generator": "engine.dispatch.content_adapter._phi_s_label",
             "status": "DERIVED",
-            "value": "high pressure"
+            "value": "near equilibrium"
           },
           "kappa_living_zone": {
             "generator": "engine.node.equation_constants.KAPPA_LIVING_ZONE",

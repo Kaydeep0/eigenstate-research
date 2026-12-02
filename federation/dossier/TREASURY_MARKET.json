@@ -1,11 +1,11 @@
 {
   "entity": "TREASURY_MARKET",
   "node": "34539544",
-  "compiled_at": "2026-12-02T02:13:26.505671+00:00",
-  "digest": "sha256:58c95d06ee1614835b0b666a89081bbc3e3f6f2960f4f7758599d63a17da4913",
+  "compiled_at": "2026-12-02T03:42:13.449321+00:00",
+  "digest": "sha256:fa0e9eb9a146e8a746d8ad99ecf86105ede880134d5a740bdd392f501f2116c8",
   "own_numbers": {
-    "phi_s": 1.6779,
-    "kappa": 0.1583,
+    "phi_s": 0.0598,
+    "kappa": 0.1187,
     "mass": 0.0789,
     "power": 0.89,
     "extraction": 2375912.0,
@@ -193,11 +193,11 @@
   },
   "drift": {
     "level": "flag",
-    "headline": "phi_s +2706% over 398 cycles",
-    "cycles": 398,
+    "headline": "extraction +115% over 399 cycles",
+    "cycles": 399,
     "delta_last_cycle": {
-      "phi_s": 1.6181,
-      "kappa": 0.1832,
+      "phi_s": -1.6181,
+      "kappa": -0.0396,
       "power": 0.0,
       "extraction": 0.0,
       "boundary_score": 0.0
@@ -212,7 +212,7 @@
         "status": "live",
         "series_id": "GFDEBTN",
         "label": "federal_debt_millions",
-        "last_observed_at": "2026-12-01T23:49:23.754898+00:00",
+        "last_observed_at": "2026-12-02T03:18:26.056105+00:00",
         "note": "fredgraph.csv at feed request time; parkash macro via population_field"
       }
     ],
@@ -437,7 +437,7 @@
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "TREASURY_MARKET",
     "observed_at": null,
-    "compiled_at": "2026-12-02T02:13:26.505671+00:00",
+    "compiled_at": "2026-12-02T03:42:13.449321+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -700,9 +700,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-12-02T02:13:26.505671+00:00",
+        "compiled_at": "2026-12-02T03:42:13.449321+00:00",
         "last_observation": null,
-        "drift_cycles": 398
+        "drift_cycles": 399
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -937,7 +937,7 @@
     ],
     "metric_outputs": {
       "phi_s": {
-        "value": 1.6779,
+        "value": 0.0598,
         "unit": "dimensionless_index",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -954,7 +954,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.1583,
+        "value": 0.1187,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -1002,7 +1002,7 @@
         "phi_s_label": {
           "generator": "engine.dispatch.content_adapter._phi_s_label",
           "status": "DERIVED",
-          "value": "high pressure"
+          "value": "low pressure"
         },
         "kappa_living_zone": {
           "generator": "engine.node.equation_constants.KAPPA_LIVING_ZONE",
@@ -1026,7 +1026,7 @@
         "entity_id": "TREASURY_MARKET",
         "value_path": "own_numbers.phi_s",
         "display_glyph": "\u03a6_S",
-        "magnitude": 1.6779,
+        "magnitude": 0.0598,
         "kind": "derived",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -1080,7 +1080,7 @@
         "entity_id": "TREASURY_MARKET",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.1583,
+        "magnitude": 0.1187,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -1187,7 +1187,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:2cc3ec6fddf44841c8b85828c50130d62106892dbff2fb0cf1a31b9c34b1dcb8"
+    "snapshot_id": "sha256:ba6a7b8e5f6b3d3f7c2e38a8c196be82950b4c093ee584b22ff0524988d8e9fd"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -1226,11 +1226,11 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:2cc3ec6fddf44841c8b85828c50130d62106892dbff2fb0cf1a31b9c34b1dcb8",
-  "projection_compiled_at": "2026-12-02T02:13:26.844335+00:00",
+  "source_snapshot_id": "sha256:ba6a7b8e5f6b3d3f7c2e38a8c196be82950b4c093ee584b22ff0524988d8e9fd",
+  "projection_compiled_at": "2026-12-02T03:42:13.739491+00:00",
   "freshness": {
     "source_observed_at": null,
-    "projection_compiled_at": "2026-12-02T02:13:26.844335+00:00",
+    "projection_compiled_at": "2026-12-02T03:42:13.739491+00:00",
     "age_seconds": null,
     "status": "UNKNOWN",
     "relative_to": "projection_compiled_at"
@@ -1238,11 +1238,11 @@
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:2cc3ec6fddf44841c8b85828c50130d62106892dbff2fb0cf1a31b9c34b1dcb8",
-    "compiled_at": "2026-12-02T02:13:26.844335+00:00",
+    "source_snapshot_id": "sha256:ba6a7b8e5f6b3d3f7c2e38a8c196be82950b4c093ee584b22ff0524988d8e9fd",
+    "compiled_at": "2026-12-02T03:42:13.739491+00:00",
     "freshness": {
       "source_observed_at": null,
-      "projection_compiled_at": "2026-12-02T02:13:26.844335+00:00",
+      "projection_compiled_at": "2026-12-02T03:42:13.739491+00:00",
       "age_seconds": null,
       "status": "UNKNOWN",
       "relative_to": "projection_compiled_at"
@@ -1395,9 +1395,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-12-02T02:13:26.505671+00:00",
+          "compiled_at": "2026-12-02T03:42:13.449321+00:00",
           "last_observation": null,
-          "drift_cycles": 398
+          "drift_cycles": 399
         },
         "reason": null,
         "family": "observation_age",
@@ -1700,8 +1700,8 @@
       "entity": "TREASURY_MARKET",
       "first_prospective_observation": null,
       "latest_prospective_observation": null,
-      "n_prospective_snapshots": 332,
-      "identity_comparable_transitions": 328,
+      "n_prospective_snapshots": 333,
+      "identity_comparable_transitions": 329,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
@@ -1739,7 +1739,7 @@
           "phi_s_label": {
             "generator": "engine.dispatch.content_adapter._phi_s_label",
             "status": "DERIVED",
-            "value": "high pressure"
+            "value": "low pressure"
           },
           "kappa_living_zone": {
             "generator": "engine.node.equation_constants.KAPPA_LIVING_ZONE",
