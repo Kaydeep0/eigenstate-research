@@ -1,11 +1,11 @@
 {
   "entity": "AAVE_V3",
   "node": "34539544",
-  "compiled_at": "2026-12-03T14:03:01.059812+00:00",
-  "digest": "sha256:af5ffd4cfbfd16f20ff30b1ebe4eb79d45ad197088924d0d443d0c8bba1473a9",
+  "compiled_at": "2026-12-03T14:32:58.789671+00:00",
+  "digest": "sha256:aeb17404a1295339649aeb060441d00d891fbe999f6a8c818fa0e8d0cd68bc3b",
   "own_numbers": {
-    "phi_s": 3.2362,
-    "kappa": 0.1452,
+    "phi_s": 1.6181,
+    "kappa": 0.1625,
     "mass": 0.0348,
     "power": null,
     "extraction": null,
@@ -61,12 +61,12 @@
   ],
   "monetary_position": null,
   "drift": {
-    "level": "flag",
-    "headline": "phi_s +100% over 368 cycles",
-    "cycles": 368,
+    "level": "watch",
+    "headline": "kappa -0.159 over 369 cycles",
+    "cycles": 369,
     "delta_last_cycle": {
-      "phi_s": 1.6181,
-      "kappa": -0.0501
+      "phi_s": -1.6181,
+      "kappa": 0.0173
     }
   },
   "network_plugs": {
@@ -217,10 +217,10 @@
     "cite_class": "citeable",
     "source": "srr_grounding_defillama",
     "wire": "srr_sensor",
-    "ts": "2026-12-03T10:40:54.851473+00:00",
+    "ts": "2026-12-03T14:09:11.020393+00:00",
     "write_reason": "srr_grounded_primary_aum",
     "source_url": null,
-    "vault_row_ref": "sensor:srr_sensor:AAVE_V3:2026-12-03T10:40:54.851473+00:00",
+    "vault_row_ref": "sensor:srr_sensor:AAVE_V3:2026-12-03T14:09:11.020393+00:00",
     "sensor_id": null,
     "surge_domain": "progression",
     "sigma_key": "sigma_progression",
@@ -252,8 +252,8 @@
   "field_state": {
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "AAVE_V3",
-    "observed_at": "2026-12-03T10:40:54.851473+00:00",
-    "compiled_at": "2026-12-03T14:03:01.059812+00:00",
+    "observed_at": "2026-12-03T14:09:11.020393+00:00",
+    "compiled_at": "2026-12-03T14:32:58.789671+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -405,9 +405,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-12-03T14:03:01.059812+00:00",
-        "last_observation": "2026-12-03T10:40:54.851473+00:00",
-        "drift_cycles": 368
+        "compiled_at": "2026-12-03T14:32:58.789671+00:00",
+        "last_observation": "2026-12-03T14:09:11.020393+00:00",
+        "drift_cycles": 369
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -543,7 +543,7 @@
     "relationships": [],
     "metric_outputs": {
       "phi_s": {
-        "value": 3.2362,
+        "value": 1.6181,
         "unit": "dimensionless_index",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -560,7 +560,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.1452,
+        "value": 0.1625,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -632,7 +632,7 @@
         "entity_id": "AAVE_V3",
         "value_path": "own_numbers.phi_s",
         "display_glyph": "\u03a6_S",
-        "magnitude": 3.2362,
+        "magnitude": 1.6181,
         "kind": "derived",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -686,7 +686,7 @@
         "entity_id": "AAVE_V3",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.1452,
+        "magnitude": 0.1625,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -793,7 +793,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:20a58993538c06ee1b878d9d43d81e7dd6ee7b8f77d3168b8fba81e196cfe244"
+    "snapshot_id": "sha256:87d7a5a5bf909c5406b435700596ff05c5a2b52e4663a7961c189fe1a5f401cd"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -832,24 +832,24 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:20a58993538c06ee1b878d9d43d81e7dd6ee7b8f77d3168b8fba81e196cfe244",
-  "projection_compiled_at": "2026-12-03T14:03:01.145995+00:00",
+  "source_snapshot_id": "sha256:87d7a5a5bf909c5406b435700596ff05c5a2b52e4663a7961c189fe1a5f401cd",
+  "projection_compiled_at": "2026-12-03T14:32:58.938883+00:00",
   "freshness": {
-    "source_observed_at": "2026-12-03T10:40:54.851473+00:00",
-    "projection_compiled_at": "2026-12-03T14:03:01.145995+00:00",
-    "age_seconds": 12126,
+    "source_observed_at": "2026-12-03T14:09:11.020393+00:00",
+    "projection_compiled_at": "2026-12-03T14:32:58.938883+00:00",
+    "age_seconds": 1427,
     "status": "CURRENT",
     "relative_to": "projection_compiled_at"
   },
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:20a58993538c06ee1b878d9d43d81e7dd6ee7b8f77d3168b8fba81e196cfe244",
-    "compiled_at": "2026-12-03T14:03:01.145995+00:00",
+    "source_snapshot_id": "sha256:87d7a5a5bf909c5406b435700596ff05c5a2b52e4663a7961c189fe1a5f401cd",
+    "compiled_at": "2026-12-03T14:32:58.938883+00:00",
     "freshness": {
-      "source_observed_at": "2026-12-03T10:40:54.851473+00:00",
-      "projection_compiled_at": "2026-12-03T14:03:01.145995+00:00",
-      "age_seconds": 12126,
+      "source_observed_at": "2026-12-03T14:09:11.020393+00:00",
+      "projection_compiled_at": "2026-12-03T14:32:58.938883+00:00",
+      "age_seconds": 1427,
       "status": "CURRENT",
       "relative_to": "projection_compiled_at"
     },
@@ -922,7 +922,7 @@
       }
     ],
     "state": {
-      "observed_at": "2026-12-03T10:40:54.851473+00:00",
+      "observed_at": "2026-12-03T14:09:11.020393+00:00",
       "snapshot_role": "PROSPECTIVE_SNAPSHOT",
       "identity_contract": "geniusflow.observer_identity.v1",
       "t0_labeled": false
@@ -947,9 +947,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-12-03T14:03:01.059812+00:00",
-          "last_observation": "2026-12-03T10:40:54.851473+00:00",
-          "drift_cycles": 368
+          "compiled_at": "2026-12-03T14:32:58.789671+00:00",
+          "last_observation": "2026-12-03T14:09:11.020393+00:00",
+          "drift_cycles": 369
         },
         "reason": null,
         "family": "observation_age",
@@ -1070,9 +1070,9 @@
     "observation_clock": {
       "entity": "AAVE_V3",
       "first_prospective_observation": "2026-08-25T03:36:24.024037+00:00",
-      "latest_prospective_observation": "2026-12-03T10:40:54.851473+00:00",
-      "n_prospective_snapshots": 356,
-      "identity_comparable_transitions": 350,
+      "latest_prospective_observation": "2026-12-03T14:09:11.020393+00:00",
+      "n_prospective_snapshots": 358,
+      "identity_comparable_transitions": 352,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
