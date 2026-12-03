@@ -1,11 +1,11 @@
 {
   "entity": "JUSTLEND",
   "node": "34539544",
-  "compiled_at": "2026-12-03T17:03:18.102145+00:00",
-  "digest": "sha256:a4d9c560ba115b9f19d6bc876b41c9ec1c3cac6f0c5e746cf4773d336cd8e360",
+  "compiled_at": "2026-12-03T23:09:43.170074+00:00",
+  "digest": "sha256:f290ece52eea8401ad17e149af4d369b2577eee40de7fe84a217046b662aa9e2",
   "own_numbers": {
-    "phi_s": 1.6181,
-    "kappa": 0.1625,
+    "phi_s": null,
+    "kappa": null,
     "mass": 0.0348,
     "power": null,
     "extraction": null,
@@ -29,27 +29,7 @@
     },
     "peers_by_power": []
   },
-  "relationships": {
-    "in_degree": 0,
-    "out_degree": 0,
-    "by_vector": {
-      "Capital": {
-        "out": 0.0,
-        "in": 0.0
-      },
-      "Infrastructure": {
-        "out": 0.0,
-        "in": 0.0
-      },
-      "Information": {
-        "out": 0.0,
-        "in": 0.0
-      }
-    },
-    "top_inbound": [],
-    "top_outbound": [],
-    "gravity_pairs": []
-  },
+  "relationships": null,
   "role_participations": [],
   "monetary_position": null,
   "drift": {
@@ -250,7 +230,7 @@
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "JUSTLEND",
     "observed_at": "2026-12-03T14:09:32.971901+00:00",
-    "compiled_at": "2026-12-03T17:03:18.102145+00:00",
+    "compiled_at": "2026-12-03T23:09:43.170074+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -435,7 +415,7 @@
       "not_families": [
         "structural_position"
       ],
-      "status": "DERIVED",
+      "status": "UNKNOWN",
       "source": "dossier.relationships",
       "observation_id": "none",
       "comparability": false,
@@ -444,7 +424,7 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-12-03T17:03:18.102145+00:00",
+        "compiled_at": "2026-12-03T23:09:43.170074+00:00",
         "last_observation": "2026-12-03T14:09:32.971901+00:00",
         "drift_cycles": 308
       },
@@ -624,7 +604,7 @@
     "relationships": [],
     "metric_outputs": {
       "phi_s": {
-        "value": 1.6181,
+        "value": null,
         "unit": "dimensionless_index",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -632,7 +612,7 @@
           "shannon_bits",
           "world_causal_lead"
         ],
-        "status": "DERIVED",
+        "status": "UNKNOWN",
         "source": "own_numbers.phi_s",
         "observation_id": "none",
         "comparability": false,
@@ -641,14 +621,14 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.1625,
+        "value": null,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
           "host_kappa_blend",
           "gamma_labeled_as_kappa"
         ],
-        "status": "DERIVED",
+        "status": "UNKNOWN",
         "source": "own_numbers.kappa",
         "observation_id": "none",
         "comparability": false,
@@ -688,8 +668,8 @@
         "editorial": false,
         "phi_s_label": {
           "generator": "engine.dispatch.content_adapter._phi_s_label",
-          "status": "DERIVED",
-          "value": "high pressure"
+          "status": "UNKNOWN",
+          "value": null
         },
         "kappa_living_zone": {
           "generator": "engine.node.equation_constants.KAPPA_LIVING_ZONE",
@@ -713,7 +693,7 @@
         "entity_id": "JUSTLEND",
         "value_path": "own_numbers.phi_s",
         "display_glyph": "\u03a6_S",
-        "magnitude": 1.6181,
+        "magnitude": null,
         "kind": "derived",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -760,14 +740,14 @@
           "kappa",
           "none"
         ],
-        "epistemic_status": "DERIVED"
+        "epistemic_status": "UNKNOWN"
       },
       "own_numbers.kappa": {
         "schema_id": "geniusflow.state_identity.v0",
         "entity_id": "JUSTLEND",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.1625,
+        "magnitude": null,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -813,7 +793,7 @@
           "kappa",
           "none"
         ],
-        "epistemic_status": "DERIVED"
+        "epistemic_status": "UNKNOWN"
       },
       "network_plugs.observation.last_delta_i": {
         "schema_id": "geniusflow.state_identity.v0",
@@ -874,7 +854,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:f9c9862dc1737d5240db6f97b7c43c0a39ca3a747fb246ed49580becaf0a6a0e"
+    "snapshot_id": "sha256:4f4d0c7608baeb0ae8f3caa12313b576fe4e7d874d56626b3a75c5e924f0aec1"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -887,9 +867,9 @@
       "attested": 3
     },
     "slots_by_class": {
-      "KNOWN_CURRENT": 3,
+      "KNOWN_CURRENT": 2,
       "KNOWN_STALE": 0,
-      "KNOWN_MISSING": 3,
+      "KNOWN_MISSING": 4,
       "KNOWN_INCOMPARABLE": 1,
       "BROKEN_PIPE": 0,
       "NOT_WIRED": 1,
@@ -899,9 +879,9 @@
       "UNKNOWN": 0
     },
     "aliases": {
-      "supported": 3,
+      "supported": 2,
       "unsupported": 1,
-      "unknown": 3,
+      "unknown": 4,
       "withheld": 2,
       "broken_pipe": 0,
       "not_wired": 1,
@@ -913,24 +893,24 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:f9c9862dc1737d5240db6f97b7c43c0a39ca3a747fb246ed49580becaf0a6a0e",
-  "projection_compiled_at": "2026-12-03T17:03:18.181213+00:00",
+  "source_snapshot_id": "sha256:4f4d0c7608baeb0ae8f3caa12313b576fe4e7d874d56626b3a75c5e924f0aec1",
+  "projection_compiled_at": "2026-12-03T23:09:43.294878+00:00",
   "freshness": {
     "source_observed_at": "2026-12-03T14:09:32.971901+00:00",
-    "projection_compiled_at": "2026-12-03T17:03:18.181213+00:00",
-    "age_seconds": 10425,
+    "projection_compiled_at": "2026-12-03T23:09:43.294878+00:00",
+    "age_seconds": 32410,
     "status": "CURRENT",
     "relative_to": "projection_compiled_at"
   },
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:f9c9862dc1737d5240db6f97b7c43c0a39ca3a747fb246ed49580becaf0a6a0e",
-    "compiled_at": "2026-12-03T17:03:18.181213+00:00",
+    "source_snapshot_id": "sha256:4f4d0c7608baeb0ae8f3caa12313b576fe4e7d874d56626b3a75c5e924f0aec1",
+    "compiled_at": "2026-12-03T23:09:43.294878+00:00",
     "freshness": {
       "source_observed_at": "2026-12-03T14:09:32.971901+00:00",
-      "projection_compiled_at": "2026-12-03T17:03:18.181213+00:00",
-      "age_seconds": 10425,
+      "projection_compiled_at": "2026-12-03T23:09:43.294878+00:00",
+      "age_seconds": 32410,
       "status": "CURRENT",
       "relative_to": "projection_compiled_at"
     },
@@ -1070,7 +1050,7 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-12-03T17:03:18.102145+00:00",
+          "compiled_at": "2026-12-03T23:09:43.170074+00:00",
           "last_observation": "2026-12-03T14:09:32.971901+00:00",
           "drift_cycles": 308
         },
@@ -1099,8 +1079,8 @@
       "projection": true,
       "embedded_in_field_state": false,
       "feeds_qpo": false,
-      "supported": 3,
-      "unknown": 3,
+      "supported": 2,
+      "unknown": 4,
       "withheld": 2,
       "broken_pipe": 0,
       "not_wired": 1,
@@ -1110,9 +1090,9 @@
         "attested": 3
       },
       "aliases": {
-        "supported": 3,
+        "supported": 2,
         "unsupported": 1,
-        "unknown": 3,
+        "unknown": 4,
         "withheld": 2,
         "broken_pipe": 0,
         "not_wired": 1,
@@ -1121,9 +1101,9 @@
         "relationship_gap": 0
       },
       "slots_by_class": {
-        "KNOWN_CURRENT": 3,
+        "KNOWN_CURRENT": 2,
         "KNOWN_STALE": 0,
-        "KNOWN_MISSING": 3,
+        "KNOWN_MISSING": 4,
         "KNOWN_INCOMPARABLE": 1,
         "BROKEN_PIPE": 0,
         "NOT_WIRED": 1,
@@ -1134,36 +1114,16 @@
       },
       "note": "aliases map existing gap-map classes for machines. They are not a new taxonomy. Gap map is not embedded in Field State."
     },
-    "relationships": {
-      "in_degree": 0,
-      "out_degree": 0,
-      "by_vector": {
-        "Capital": {
-          "out": 0.0,
-          "in": 0.0
-        },
-        "Infrastructure": {
-          "out": 0.0,
-          "in": 0.0
-        },
-        "Information": {
-          "out": 0.0,
-          "in": 0.0
-        }
-      },
-      "top_inbound": [],
-      "top_outbound": [],
-      "gravity_pairs": []
-    },
+    "relationships": {},
     "relationship_state": [],
     "knowledge_gaps": {
       "href": "/api/dossier?entity=JUSTLEND&view=gaps",
       "summary": {
         "n": 11,
         "by_class": {
-          "KNOWN_CURRENT": 3,
+          "KNOWN_CURRENT": 2,
           "KNOWN_STALE": 0,
-          "KNOWN_MISSING": 3,
+          "KNOWN_MISSING": 4,
           "KNOWN_INCOMPARABLE": 1,
           "BROKEN_PIPE": 0,
           "NOT_WIRED": 1,
@@ -1194,8 +1154,8 @@
       "entity": "JUSTLEND",
       "first_prospective_observation": "2026-08-25T03:36:43.377366+00:00",
       "latest_prospective_observation": "2026-12-03T14:09:32.971901+00:00",
-      "n_prospective_snapshots": 308,
-      "identity_comparable_transitions": 301,
+      "n_prospective_snapshots": 309,
+      "identity_comparable_transitions": 302,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
@@ -1219,7 +1179,7 @@
       "generators": [
         {
           "id": "engine.dispatch.content_adapter._phi_s_label",
-          "status": "DERIVED",
+          "status": "UNKNOWN",
           "field": "phi_s_label"
         }
       ],
@@ -1232,8 +1192,8 @@
           "editorial": false,
           "phi_s_label": {
             "generator": "engine.dispatch.content_adapter._phi_s_label",
-            "status": "DERIVED",
-            "value": "high pressure"
+            "status": "UNKNOWN",
+            "value": null
           },
           "kappa_living_zone": {
             "generator": "engine.node.equation_constants.KAPPA_LIVING_ZONE",

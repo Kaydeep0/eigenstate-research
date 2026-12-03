@@ -1,11 +1,11 @@
 {
   "entity": "BLACKROCK",
   "node": "34539544",
-  "compiled_at": "2026-12-03T17:03:01.001544+00:00",
-  "digest": "sha256:dff2af8c19419a5ea6d9c2c41e6c1e9b60b9551472c7809221907c0d5e69c49e",
+  "compiled_at": "2026-12-03T23:09:22.156857+00:00",
+  "digest": "sha256:907a0c4bc7d50515109726709be73075e5506ab116df0f943f95d49ebd5c966d",
   "own_numbers": {
     "phi_s": 4.9047,
-    "kappa": 0.1625,
+    "kappa": 0.1869,
     "mass": 0.219478,
     "power": 0.0,
     "extraction": 341.7143,
@@ -188,11 +188,11 @@
   },
   "drift": {
     "level": "flag",
-    "headline": "phi_s +8199% over 409 cycles",
-    "cycles": 409,
+    "headline": "phi_s +8199% over 411 cycles",
+    "cycles": 411,
     "delta_last_cycle": {
-      "phi_s": -1.6182,
-      "kappa": 0.0173,
+      "phi_s": 1.6181,
+      "kappa": 0.1055,
       "power": 0.0,
       "extraction": 0.0,
       "gravity_mass": 0.0,
@@ -200,7 +200,7 @@
     }
   },
   "network_plugs": {
-    "freshness": "live",
+    "freshness": "live_at_request",
     "inbound": [
       {
         "network": "defillama",
@@ -211,10 +211,10 @@
       {
         "network": "sec_edgar",
         "kind": "regulatory_primary",
-        "status": "live",
-        "last_observed_at": "2026-12-03T16:01:11.113207+00:00",
+        "status": "live_at_request",
+        "last_observed_at": "2026-12-03T20:05:01.874626+00:00",
         "filings": null,
-        "note": "BlackRock Finance, Inc. \u2014 48826 total filings, 0 in last 90d"
+        "note": "CIK 0001364742 \u2014 live on feed + parkash sensor"
       }
     ],
     "outbound": [
@@ -409,10 +409,10 @@
     "cite_class": "citeable",
     "source": "sec_edgar",
     "wire": "sec_entities",
-    "ts": "2026-12-03T14:09:54.268694+00:00",
-    "write_reason": "change_111.2pct",
+    "ts": "2026-12-03T17:44:58.272400+00:00",
+    "write_reason": "change_30.5pct",
     "source_url": null,
-    "vault_row_ref": "vault:117:BLACKROCK:sec_edgar:2026-12-03T14:09:54.268694+00:00",
+    "vault_row_ref": "vault:94:BLACKROCK:sec_edgar:2026-12-03T17:44:58.272400+00:00",
     "sensor_id": null,
     "surge_domain": "progression",
     "sigma_key": "sigma_progression",
@@ -459,8 +459,8 @@
   "field_state": {
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "BLACKROCK",
-    "observed_at": "2026-12-03T14:09:54.268694+00:00",
-    "compiled_at": "2026-12-03T17:03:01.001544+00:00",
+    "observed_at": "2026-12-03T17:44:58.272400+00:00",
+    "compiled_at": "2026-12-03T23:09:22.156857+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -747,9 +747,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-12-03T17:03:01.001544+00:00",
-        "last_observation": "2026-12-03T14:09:54.268694+00:00",
-        "drift_cycles": 409
+        "compiled_at": "2026-12-03T23:09:22.156857+00:00",
+        "last_observation": "2026-12-03T17:44:58.272400+00:00",
+        "drift_cycles": 411
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -1025,7 +1025,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.1625,
+        "value": 0.1869,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -1151,7 +1151,7 @@
         "entity_id": "BLACKROCK",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.1625,
+        "magnitude": 0.1869,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -1258,7 +1258,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:74ef54294311ae844116ebbab0cff5f20eb5d1b2cd48b3a58f5129a51b9b1b47"
+    "snapshot_id": "sha256:958cea06b261835b19183d69bf04d53ceb7a0d8ae88e96d97ec9959a2c0e6808"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -1297,24 +1297,24 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:74ef54294311ae844116ebbab0cff5f20eb5d1b2cd48b3a58f5129a51b9b1b47",
-  "projection_compiled_at": "2026-12-03T17:03:01.138912+00:00",
+  "source_snapshot_id": "sha256:958cea06b261835b19183d69bf04d53ceb7a0d8ae88e96d97ec9959a2c0e6808",
+  "projection_compiled_at": "2026-12-03T23:09:22.245254+00:00",
   "freshness": {
-    "source_observed_at": "2026-12-03T14:09:54.268694+00:00",
-    "projection_compiled_at": "2026-12-03T17:03:01.138912+00:00",
-    "age_seconds": 10386,
+    "source_observed_at": "2026-12-03T17:44:58.272400+00:00",
+    "projection_compiled_at": "2026-12-03T23:09:22.245254+00:00",
+    "age_seconds": 19463,
     "status": "CURRENT",
     "relative_to": "projection_compiled_at"
   },
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:74ef54294311ae844116ebbab0cff5f20eb5d1b2cd48b3a58f5129a51b9b1b47",
-    "compiled_at": "2026-12-03T17:03:01.138912+00:00",
+    "source_snapshot_id": "sha256:958cea06b261835b19183d69bf04d53ceb7a0d8ae88e96d97ec9959a2c0e6808",
+    "compiled_at": "2026-12-03T23:09:22.245254+00:00",
     "freshness": {
-      "source_observed_at": "2026-12-03T14:09:54.268694+00:00",
-      "projection_compiled_at": "2026-12-03T17:03:01.138912+00:00",
-      "age_seconds": 10386,
+      "source_observed_at": "2026-12-03T17:44:58.272400+00:00",
+      "projection_compiled_at": "2026-12-03T23:09:22.245254+00:00",
+      "age_seconds": 19463,
       "status": "CURRENT",
       "relative_to": "projection_compiled_at"
     },
@@ -1429,7 +1429,7 @@
       }
     ],
     "state": {
-      "observed_at": "2026-12-03T14:09:54.268694+00:00",
+      "observed_at": "2026-12-03T17:44:58.272400+00:00",
       "snapshot_role": "PROSPECTIVE_SNAPSHOT",
       "identity_contract": "geniusflow.observer_identity.v1",
       "t0_labeled": false
@@ -1466,9 +1466,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-12-03T17:03:01.001544+00:00",
-          "last_observation": "2026-12-03T14:09:54.268694+00:00",
-          "drift_cycles": 409
+          "compiled_at": "2026-12-03T23:09:22.156857+00:00",
+          "last_observation": "2026-12-03T17:44:58.272400+00:00",
+          "drift_cycles": 411
         },
         "reason": null,
         "family": "observation_age",
@@ -1833,9 +1833,9 @@
     "observation_clock": {
       "entity": "BLACKROCK",
       "first_prospective_observation": "2026-08-25T03:36:54.287538+00:00",
-      "latest_prospective_observation": "2026-12-03T14:09:54.268694+00:00",
-      "n_prospective_snapshots": 359,
-      "identity_comparable_transitions": 349,
+      "latest_prospective_observation": "2026-12-03T17:44:58.272400+00:00",
+      "n_prospective_snapshots": 361,
+      "identity_comparable_transitions": 351,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",

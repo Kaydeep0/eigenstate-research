@@ -1,11 +1,11 @@
 {
   "entity": "RIPPLE",
   "node": "34539544",
-  "compiled_at": "2026-12-03T17:03:26.097541+00:00",
-  "digest": "sha256:94930dda74fd4eff587a0846795351e02cb32e19228beffc62fbc214b05b2124",
+  "compiled_at": "2026-12-03T23:09:53.092055+00:00",
+  "digest": "sha256:098c4fa4602d075188bb8f75121c1043a19df9e4e68de665895444c15a419d5c",
   "own_numbers": {
-    "phi_s": 3.2362,
-    "kappa": 0.1625,
+    "phi_s": 4.8544,
+    "kappa": 0.1869,
     "mass": null,
     "power": null,
     "extraction": null,
@@ -58,23 +58,23 @@
   "monetary_position": null,
   "drift": {
     "level": "flag",
-    "headline": "phi_s +100% over 405 cycles",
-    "cycles": 405,
+    "headline": "phi_s +200% over 407 cycles",
+    "cycles": 407,
     "delta_last_cycle": {
-      "phi_s": -4.8544,
-      "kappa": 0.0173
+      "phi_s": 1.6182,
+      "kappa": 0.1055
     }
   },
   "network_plugs": {
-    "freshness": "live",
+    "freshness": "live_at_request",
     "inbound": [
       {
         "network": "sec_edgar",
         "kind": "regulatory_primary",
-        "status": "live",
-        "last_observed_at": "2026-12-03T16:01:11.113207+00:00",
+        "status": "live_at_request",
+        "last_observed_at": "2026-12-03T20:05:01.874626+00:00",
         "filings": null,
-        "note": "Ripple Labs Inc. \u2014 16 total filings, 1 in last 90d"
+        "note": "CIK 0001685012"
       }
     ],
     "outbound": [
@@ -264,10 +264,10 @@
     "cite_class": "citeable",
     "source": "sec_edgar",
     "wire": "sec_entities",
-    "ts": "2026-12-03T14:09:54.282243+00:00",
-    "write_reason": "change_8.3pct",
+    "ts": "2026-12-03T17:44:58.284115+00:00",
+    "write_reason": "change_43.4pct",
     "source_url": null,
-    "vault_row_ref": "vault:121:RIPPLE:sec_edgar:2026-12-03T14:09:54.282243+00:00",
+    "vault_row_ref": "vault:98:RIPPLE:sec_edgar:2026-12-03T17:44:58.284115+00:00",
     "sensor_id": null,
     "surge_domain": "progression",
     "sigma_key": "sigma_progression",
@@ -299,8 +299,8 @@
   "field_state": {
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "RIPPLE",
-    "observed_at": "2026-12-03T14:09:54.282243+00:00",
-    "compiled_at": "2026-12-03T17:03:26.097541+00:00",
+    "observed_at": "2026-12-03T17:44:58.284115+00:00",
+    "compiled_at": "2026-12-03T23:09:53.092055+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -494,9 +494,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-12-03T17:03:26.097541+00:00",
-        "last_observation": "2026-12-03T14:09:54.282243+00:00",
-        "drift_cycles": 405
+        "compiled_at": "2026-12-03T23:09:53.092055+00:00",
+        "last_observation": "2026-12-03T17:44:58.284115+00:00",
+        "drift_cycles": 407
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -674,7 +674,7 @@
     "relationships": [],
     "metric_outputs": {
       "phi_s": {
-        "value": 3.2362,
+        "value": 4.8544,
         "unit": "dimensionless_index",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -691,7 +691,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.1625,
+        "value": 0.1869,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -763,7 +763,7 @@
         "entity_id": "RIPPLE",
         "value_path": "own_numbers.phi_s",
         "display_glyph": "\u03a6_S",
-        "magnitude": 3.2362,
+        "magnitude": 4.8544,
         "kind": "derived",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -817,7 +817,7 @@
         "entity_id": "RIPPLE",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.1625,
+        "magnitude": 0.1869,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -924,7 +924,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:c2be82004241c12811b615c390bc326d86ccafe030cfc5ff70bc107a5ba398c9"
+    "snapshot_id": "sha256:61ef1a17481c7b23f9963878c9a549a64e16eb6b7b255abdc1fb7aef83184da6"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -963,24 +963,24 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:c2be82004241c12811b615c390bc326d86ccafe030cfc5ff70bc107a5ba398c9",
-  "projection_compiled_at": "2026-12-03T17:03:26.179270+00:00",
+  "source_snapshot_id": "sha256:61ef1a17481c7b23f9963878c9a549a64e16eb6b7b255abdc1fb7aef83184da6",
+  "projection_compiled_at": "2026-12-03T23:09:53.223775+00:00",
   "freshness": {
-    "source_observed_at": "2026-12-03T14:09:54.282243+00:00",
-    "projection_compiled_at": "2026-12-03T17:03:26.179270+00:00",
-    "age_seconds": 10411,
+    "source_observed_at": "2026-12-03T17:44:58.284115+00:00",
+    "projection_compiled_at": "2026-12-03T23:09:53.223775+00:00",
+    "age_seconds": 19494,
     "status": "CURRENT",
     "relative_to": "projection_compiled_at"
   },
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:c2be82004241c12811b615c390bc326d86ccafe030cfc5ff70bc107a5ba398c9",
-    "compiled_at": "2026-12-03T17:03:26.179270+00:00",
+    "source_snapshot_id": "sha256:61ef1a17481c7b23f9963878c9a549a64e16eb6b7b255abdc1fb7aef83184da6",
+    "compiled_at": "2026-12-03T23:09:53.223775+00:00",
     "freshness": {
-      "source_observed_at": "2026-12-03T14:09:54.282243+00:00",
-      "projection_compiled_at": "2026-12-03T17:03:26.179270+00:00",
-      "age_seconds": 10411,
+      "source_observed_at": "2026-12-03T17:44:58.284115+00:00",
+      "projection_compiled_at": "2026-12-03T23:09:53.223775+00:00",
+      "age_seconds": 19494,
       "status": "CURRENT",
       "relative_to": "projection_compiled_at"
     },
@@ -1095,7 +1095,7 @@
       }
     ],
     "state": {
-      "observed_at": "2026-12-03T14:09:54.282243+00:00",
+      "observed_at": "2026-12-03T17:44:58.284115+00:00",
       "snapshot_role": "PROSPECTIVE_SNAPSHOT",
       "identity_contract": "geniusflow.observer_identity.v1",
       "t0_labeled": false
@@ -1120,9 +1120,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-12-03T17:03:26.097541+00:00",
-          "last_observation": "2026-12-03T14:09:54.282243+00:00",
-          "drift_cycles": 405
+          "compiled_at": "2026-12-03T23:09:53.092055+00:00",
+          "last_observation": "2026-12-03T17:44:58.284115+00:00",
+          "drift_cycles": 407
         },
         "reason": null,
         "family": "observation_age",
@@ -1243,9 +1243,9 @@
     "observation_clock": {
       "entity": "RIPPLE",
       "first_prospective_observation": "2026-08-25T03:36:54.300690+00:00",
-      "latest_prospective_observation": "2026-12-03T14:09:54.282243+00:00",
-      "n_prospective_snapshots": 357,
-      "identity_comparable_transitions": 351,
+      "latest_prospective_observation": "2026-12-03T17:44:58.284115+00:00",
+      "n_prospective_snapshots": 359,
+      "identity_comparable_transitions": 353,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
