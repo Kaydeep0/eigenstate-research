@@ -1,11 +1,11 @@
 {
   "entity": "COINGECKO_DATA",
   "node": "34539544",
-  "compiled_at": "2026-12-04T05:12:52.134891+00:00",
-  "digest": "sha256:5cc67e9c1506057aee95d8a1de4829f379af6e669a90e152f7577efcf866cbc9",
+  "compiled_at": "2026-12-04T11:35:38.460085+00:00",
+  "digest": "sha256:7396186b651b9b354d485d424f6293a976ac5757119e0414702ff3ff7488760b",
   "own_numbers": {
     "phi_s": 0.02,
-    "kappa": 0.0914,
+    "kappa": 0.4343,
     "mass": 0.0348,
     "power": null,
     "extraction": null,
@@ -68,12 +68,12 @@
     "well": "fiat"
   },
   "drift": {
-    "level": "steady",
-    "headline": null,
-    "cycles": 413,
+    "level": "flag",
+    "headline": "kappa +0.422 over 415 cycles",
+    "cycles": 415,
     "delta_last_cycle": {
       "phi_s": 0.0,
-      "kappa": 0.0,
+      "kappa": 0.2678,
       "boundary_score": 0.0
     }
   },
@@ -104,8 +104,8 @@
     ],
     "observation": {
       "source": "propagated",
-      "last_observed_at": "2026-12-04T05:10:33.729872+00:00",
-      "last_delta_i": 0.0015995494309154555,
+      "last_observed_at": "2026-12-04T09:48:04.024144+00:00",
+      "last_delta_i": 0.0016035654336973497,
       "stale": false
     }
   },
@@ -222,7 +222,7 @@
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "COINGECKO_DATA",
     "observed_at": null,
-    "compiled_at": "2026-12-04T05:12:52.134891+00:00",
+    "compiled_at": "2026-12-04T11:35:38.460085+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -396,9 +396,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-12-04T05:12:52.134891+00:00",
+        "compiled_at": "2026-12-04T11:35:38.460085+00:00",
         "last_observation": null,
-        "drift_cycles": 413
+        "drift_cycles": 415
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -568,7 +568,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.0914,
+        "value": 0.4343,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -694,7 +694,7 @@
         "entity_id": "COINGECKO_DATA",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.0914,
+        "magnitude": 0.4343,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -801,7 +801,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:3d907d6a78887a295bc981249bb754f72c377f48a318c1c485197fbdd1e0782d"
+    "snapshot_id": "sha256:5ba9b6731fec9995449c5eed3a3825732d2f50b46ce2ed625fdc0882cb0df75b"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -840,11 +840,11 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:3d907d6a78887a295bc981249bb754f72c377f48a318c1c485197fbdd1e0782d",
-  "projection_compiled_at": "2026-12-04T05:12:52.456155+00:00",
+  "source_snapshot_id": "sha256:5ba9b6731fec9995449c5eed3a3825732d2f50b46ce2ed625fdc0882cb0df75b",
+  "projection_compiled_at": "2026-12-04T11:35:38.549025+00:00",
   "freshness": {
     "source_observed_at": null,
-    "projection_compiled_at": "2026-12-04T05:12:52.456155+00:00",
+    "projection_compiled_at": "2026-12-04T11:35:38.549025+00:00",
     "age_seconds": null,
     "status": "UNKNOWN",
     "relative_to": "projection_compiled_at"
@@ -852,11 +852,11 @@
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:3d907d6a78887a295bc981249bb754f72c377f48a318c1c485197fbdd1e0782d",
-    "compiled_at": "2026-12-04T05:12:52.456155+00:00",
+    "source_snapshot_id": "sha256:5ba9b6731fec9995449c5eed3a3825732d2f50b46ce2ed625fdc0882cb0df75b",
+    "compiled_at": "2026-12-04T11:35:38.549025+00:00",
     "freshness": {
       "source_observed_at": null,
-      "projection_compiled_at": "2026-12-04T05:12:52.456155+00:00",
+      "projection_compiled_at": "2026-12-04T11:35:38.549025+00:00",
       "age_seconds": null,
       "status": "UNKNOWN",
       "relative_to": "projection_compiled_at"
@@ -960,9 +960,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-12-04T05:12:52.134891+00:00",
+          "compiled_at": "2026-12-04T11:35:38.460085+00:00",
           "last_observation": null,
-          "drift_cycles": 413
+          "drift_cycles": 415
         },
         "reason": null,
         "family": "observation_age",
@@ -1129,8 +1129,8 @@
       "entity": "COINGECKO_DATA",
       "first_prospective_observation": null,
       "latest_prospective_observation": null,
-      "n_prospective_snapshots": 348,
-      "identity_comparable_transitions": 343,
+      "n_prospective_snapshots": 351,
+      "identity_comparable_transitions": 346,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
