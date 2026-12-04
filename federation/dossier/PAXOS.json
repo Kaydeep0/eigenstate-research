@@ -1,11 +1,11 @@
 {
   "entity": "PAXOS",
   "node": "34539544",
-  "compiled_at": "2026-12-03T23:12:54.167297+00:00",
-  "digest": "sha256:6cfe189b40ff5a8f03fdd9891294f6771215c02abac62c4ed301b05fb5cdc042",
+  "compiled_at": "2026-12-04T01:13:28.798257+00:00",
+  "digest": "sha256:5b1839d4054956391d9128c4b0c032b68c3f651cdfbd31fbfba471cffff7dd55",
   "own_numbers": {
-    "phi_s": 4.8744,
-    "kappa": 0.1869,
+    "phi_s": 3.2562,
+    "kappa": 0.0914,
     "mass": null,
     "power": null,
     "extraction": null,
@@ -67,16 +67,16 @@
   },
   "drift": {
     "level": "flag",
-    "headline": "phi_s +201% over 407 cycles",
-    "cycles": 407,
+    "headline": "phi_s +101% over 408 cycles",
+    "cycles": 408,
     "delta_last_cycle": {
-      "phi_s": 1.6182,
-      "kappa": 0.1055,
+      "phi_s": -1.6182,
+      "kappa": -0.0955,
       "boundary_score": 0.0
     }
   },
   "network_plugs": {
-    "freshness": "live_at_request",
+    "freshness": "live",
     "inbound": [
       {
         "network": "fred",
@@ -84,16 +84,16 @@
         "status": "live",
         "series_id": "GDP",
         "label": "stablecoin_issuer_gdp_proxy",
-        "last_observed_at": "2026-12-03T14:08:51.847768+00:00",
+        "last_observed_at": "2026-12-04T00:47:36.420470+00:00",
         "note": "fredgraph.csv at feed request time; parkash macro via population_field"
       },
       {
         "network": "sec_edgar",
         "kind": "regulatory_primary",
-        "status": "live_at_request",
-        "last_observed_at": "2026-12-03T20:05:01.874626+00:00",
+        "status": "live",
+        "last_observed_at": "2026-12-04T00:01:27.780347+00:00",
         "filings": null,
-        "note": "CIK 0002097647"
+        "note": "Paxos Labs Inc. \u2014 1 total filings, 0 in last 90d"
       }
     ],
     "outbound": [
@@ -246,10 +246,10 @@
     "cite_class": "citeable",
     "source": "sec_edgar",
     "wire": "sec_entities",
-    "ts": "2026-12-03T17:44:58.287097+00:00",
-    "write_reason": "change_62.7pct",
+    "ts": "2026-12-04T00:48:37.945028+00:00",
+    "write_reason": "change_49.6pct",
     "source_url": null,
-    "vault_row_ref": "vault:99:PAXOS:sec_edgar:2026-12-03T17:44:58.287097+00:00",
+    "vault_row_ref": "vault:123:PAXOS:sec_edgar:2026-12-04T00:48:37.945028+00:00",
     "sensor_id": null,
     "surge_domain": "progression",
     "sigma_key": "sigma_progression",
@@ -281,8 +281,8 @@
   "field_state": {
     "schema_version": "geniusflow.entity_state_snapshot.v1",
     "entity_id": "PAXOS",
-    "observed_at": "2026-12-03T17:44:58.287097+00:00",
-    "compiled_at": "2026-12-03T23:12:54.167297+00:00",
+    "observed_at": "2026-12-04T00:48:37.945028+00:00",
+    "compiled_at": "2026-12-04T01:13:28.798257+00:00",
     "organism_version": "unhashed_specimen",
     "topology_version": "topology_epoch:2026-08-14_host_admit_paypal_paxos_pyusd:members=177",
     "identity_contract": "geniusflow.observer_identity.v1",
@@ -448,9 +448,9 @@
     },
     "age": {
       "value": {
-        "compiled_at": "2026-12-03T23:12:54.167297+00:00",
-        "last_observation": "2026-12-03T17:44:58.287097+00:00",
-        "drift_cycles": 407
+        "compiled_at": "2026-12-04T01:13:28.798257+00:00",
+        "last_observation": "2026-12-04T00:48:37.945028+00:00",
+        "drift_cycles": 408
       },
       "unit": "unknown",
       "family": "observation_age",
@@ -595,7 +595,7 @@
     ],
     "metric_outputs": {
       "phi_s": {
-        "value": 4.8744,
+        "value": 3.2562,
         "unit": "dimensionless_index",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -612,7 +612,7 @@
         "note": "comparable only under the same kappa store, key, and default"
       },
       "kappa": {
-        "value": 0.1869,
+        "value": 0.0914,
         "unit": "dimensionless_index",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -684,7 +684,7 @@
         "entity_id": "PAXOS",
         "value_path": "own_numbers.phi_s",
         "display_glyph": "\u03a6_S",
-        "magnitude": 4.8744,
+        "magnitude": 3.2562,
         "kind": "derived",
         "family": "capital_flow_pressure",
         "not_families": [
@@ -738,7 +738,7 @@
         "entity_id": "PAXOS",
         "value_path": "own_numbers.kappa",
         "display_glyph": "\u03ba",
-        "magnitude": 0.1869,
+        "magnitude": 0.0914,
         "kind": "derived",
         "family": "entity_physics_kappa",
         "not_families": [
@@ -845,7 +845,7 @@
         "epistemic_status": "WITHHELD"
       }
     },
-    "snapshot_id": "sha256:11302ca0ce91d0d7662e1b99ec009178f8c9a3b3fcc6c1ef8d7b16bc26f3c180"
+    "snapshot_id": "sha256:d45170db9b9b457ace55143f9236fe0320c5cb0e76f08a69b8a835c9edd64022"
   },
   "epistemic_summary": {
     "schema": "geniusflow.epistemic_summary.v0",
@@ -884,24 +884,24 @@
   },
   "projection_version": "geniusflow.public_entity_projection.v1",
   "source_schema": "geniusflow.entity_state_snapshot.v1",
-  "source_snapshot_id": "sha256:11302ca0ce91d0d7662e1b99ec009178f8c9a3b3fcc6c1ef8d7b16bc26f3c180",
-  "projection_compiled_at": "2026-12-03T23:12:54.459734+00:00",
+  "source_snapshot_id": "sha256:d45170db9b9b457ace55143f9236fe0320c5cb0e76f08a69b8a835c9edd64022",
+  "projection_compiled_at": "2026-12-04T01:13:28.939172+00:00",
   "freshness": {
-    "source_observed_at": "2026-12-03T17:44:58.287097+00:00",
-    "projection_compiled_at": "2026-12-03T23:12:54.459734+00:00",
-    "age_seconds": 19676,
+    "source_observed_at": "2026-12-04T00:48:37.945028+00:00",
+    "projection_compiled_at": "2026-12-04T01:13:28.939172+00:00",
+    "age_seconds": 1490,
     "status": "CURRENT",
     "relative_to": "projection_compiled_at"
   },
   "public_entity_projection": {
     "projection_version": "geniusflow.public_entity_projection.v1",
     "source_schema": "geniusflow.entity_state_snapshot.v1",
-    "source_snapshot_id": "sha256:11302ca0ce91d0d7662e1b99ec009178f8c9a3b3fcc6c1ef8d7b16bc26f3c180",
-    "compiled_at": "2026-12-03T23:12:54.459734+00:00",
+    "source_snapshot_id": "sha256:d45170db9b9b457ace55143f9236fe0320c5cb0e76f08a69b8a835c9edd64022",
+    "compiled_at": "2026-12-04T01:13:28.939172+00:00",
     "freshness": {
-      "source_observed_at": "2026-12-03T17:44:58.287097+00:00",
-      "projection_compiled_at": "2026-12-03T23:12:54.459734+00:00",
-      "age_seconds": 19676,
+      "source_observed_at": "2026-12-04T00:48:37.945028+00:00",
+      "projection_compiled_at": "2026-12-04T01:13:28.939172+00:00",
+      "age_seconds": 1490,
       "status": "CURRENT",
       "relative_to": "projection_compiled_at"
     },
@@ -974,7 +974,7 @@
       }
     ],
     "state": {
-      "observed_at": "2026-12-03T17:44:58.287097+00:00",
+      "observed_at": "2026-12-04T00:48:37.945028+00:00",
       "snapshot_role": "PROSPECTIVE_SNAPSHOT",
       "identity_contract": "geniusflow.observer_identity.v1",
       "t0_labeled": false
@@ -1004,9 +1004,9 @@
       "age": {
         "status": "DERIVED",
         "value": {
-          "compiled_at": "2026-12-03T23:12:54.167297+00:00",
-          "last_observation": "2026-12-03T17:44:58.287097+00:00",
-          "drift_cycles": 407
+          "compiled_at": "2026-12-04T01:13:28.798257+00:00",
+          "last_observation": "2026-12-04T00:48:37.945028+00:00",
+          "drift_cycles": 408
         },
         "reason": null,
         "family": "observation_age",
@@ -1150,9 +1150,9 @@
     "observation_clock": {
       "entity": "PAXOS",
       "first_prospective_observation": "2026-08-25T03:36:54.304256+00:00",
-      "latest_prospective_observation": "2026-12-03T17:44:58.287097+00:00",
-      "n_prospective_snapshots": 356,
-      "identity_comparable_transitions": 350,
+      "latest_prospective_observation": "2026-12-04T00:48:37.945028+00:00",
+      "n_prospective_snapshots": 357,
+      "identity_comparable_transitions": 351,
       "world_observed_count": 0,
       "world_observed_status": "UNAVAILABLE",
       "world_observed_reason": "world_observed_producer_not_emitted",
